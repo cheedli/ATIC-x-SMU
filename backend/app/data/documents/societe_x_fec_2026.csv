@@ -1,0 +1,1052 @@
+JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompAuxNum|CompAuxLib|PieceRef|PieceDate|EcritureLib|Debit|Credit|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
+OD|Opérations diverses|1|20260101|512100|Banque BIAT - compte courant|||P00001|20260101|Solde d'ouverture banque BIAT|480000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|512200|Banque ATB - compte courant|||P00002|20260101|Solde d'ouverture banque ATB|220000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|530000|Caisse|||P00003|20260101|Solde d'ouverture caisse|8500.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|411000|Clients|||P00004|20260101|Solde d'ouverture clients|1240000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|311000|Stock matières premières|||P00005|20260101|Solde d'ouverture stock MP|380000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|355000|Stock produits finis|||P00006|20260101|Solde d'ouverture stock PF|210000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|215000|Matériel et outillage industriel|||P00007|20260101|Matériel industriel net|1650000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|213000|Constructions|||P00008|20260101|Constructions nettes|920000.000|0.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|401000|Fournisseurs|||P00009|20260101|Solde d'ouverture fournisseurs|0.000|890000.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|164000|Emprunts bancaires|||P00010|20260101|Emprunts bancaires|0.000|1400000.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|421000|Personnel - Rémunérations dues|||P00011|20260101|Personnel à payer|0.000|145000.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|431000|Sécurité sociale (CNSS)|||P00012|20260101|CNSS à payer|0.000|78000.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|445700|Etat - TVA collectée|||P00013|20260101|TVA collectée à payer|0.000|95500.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|101000|Capital social|||P00014|20260101|Capital social|0.000|2000000.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|112000|Réserves légales|||P00015|20260101|Réserves légales|0.000|200000.000|A-NOUV||20260101||TND
+OD|Opérations diverses|1|20260101|121000|Report à nouveau|||P00016|20260101|Report à nouveau|0.000|300000.000|A-NOUV||20260101||TND
+VE|Ventes|2|20260106|411000|Clients|||P00017|20260106|Facture VEN-0100 - Client A|95384.952|0.000|||20260106||TND
+VE|Ventes|2|20260106|701000|Ventes de produits finis|||P00017|20260106|Vente produit fini - Client A|0.000|80155.422|||20260106||TND
+VE|Ventes|2|20260106|445700|Etat - TVA collectée|||P00017|20260106|TVA 19% sur vente - Client A|0.000|15229.530|||20260106||TND
+VE|Ventes|3|20260123|411000|Clients|||P00018|20260123|Facture VEN-0101 - Client B|95684.461|0.000|||20260123||TND
+VE|Ventes|3|20260123|701000|Ventes de produits finis|||P00018|20260123|Vente produit fini - Client B|0.000|80407.110|||20260123||TND
+VE|Ventes|3|20260123|445700|Etat - TVA collectée|||P00018|20260123|TVA 19% sur vente - Client B|0.000|15277.351|||20260123||TND
+VE|Ventes|4|20260119|411000|Clients|||P00019|20260119|Facture VEN-0102 - Client C|49027.340|0.000|||20260119||TND
+VE|Ventes|4|20260119|701000|Ventes de produits finis|||P00019|20260119|Vente produit fini - Client C|0.000|41199.445|||20260119||TND
+VE|Ventes|4|20260119|445700|Etat - TVA collectée|||P00019|20260119|TVA 19% sur vente - Client C|0.000|7827.895|||20260119||TND
+VE|Ventes|5|20260115|411000|Clients|||P00020|20260115|Facture VEN-0103 - Client D|45090.803|0.000|||20260115||TND
+VE|Ventes|5|20260115|701000|Ventes de produits finis|||P00020|20260115|Vente produit fini - Client D|0.000|37891.431|||20260115||TND
+VE|Ventes|5|20260115|445700|Etat - TVA collectée|||P00020|20260115|TVA 19% sur vente - Client D|0.000|7199.372|||20260115||TND
+VE|Ventes|6|20260104|411000|Clients|||P00021|20260104|Facture VEN-0104 - Client E|58426.806|0.000|||20260104||TND
+VE|Ventes|6|20260104|701000|Ventes de produits finis|||P00021|20260104|Vente produit fini - Client E|0.000|49098.156|||20260104||TND
+VE|Ventes|6|20260104|445700|Etat - TVA collectée|||P00021|20260104|TVA 19% sur vente - Client E|0.000|9328.650|||20260104||TND
+VE|Ventes|7|20260118|411000|Clients|||P00022|20260118|Facture VEN-0105 - Client F|85788.978|0.000|||20260118||TND
+VE|Ventes|7|20260118|701000|Ventes de produits finis|||P00022|20260118|Vente produit fini - Client F|0.000|72091.578|||20260118||TND
+VE|Ventes|7|20260118|445700|Etat - TVA collectée|||P00022|20260118|TVA 19% sur vente - Client F|0.000|13697.400|||20260118||TND
+VE|Ventes|8|20260119|411000|Clients|||P00023|20260119|Facture VEN-0106 - Client G|57013.641|0.000|||20260119||TND
+VE|Ventes|8|20260119|701000|Ventes de produits finis|||P00023|20260119|Vente produit fini - Client G|0.000|47910.623|||20260119||TND
+VE|Ventes|8|20260119|445700|Etat - TVA collectée|||P00023|20260119|TVA 19% sur vente - Client G|0.000|9103.018|||20260119||TND
+VE|Ventes|9|20260122|411000|Clients|||P00024|20260122|Facture VEN-0107 - Client H|92876.538|0.000|||20260122||TND
+VE|Ventes|9|20260122|701000|Ventes de produits finis|||P00024|20260122|Vente produit fini - Client H|0.000|78047.511|||20260122||TND
+VE|Ventes|9|20260122|445700|Etat - TVA collectée|||P00024|20260122|TVA 19% sur vente - Client H|0.000|14829.027|||20260122||TND
+VE|Ventes|10|20260115|411000|Clients|||P00025|20260115|Facture VEN-0108 - Client A|58555.462|0.000|||20260115||TND
+VE|Ventes|10|20260115|701000|Ventes de produits finis|||P00025|20260115|Vente produit fini - Client A|0.000|49206.271|||20260115||TND
+VE|Ventes|10|20260115|445700|Etat - TVA collectée|||P00025|20260115|TVA 19% sur vente - Client A|0.000|9349.191|||20260115||TND
+AC|Achats|11|20260110|601000|Achats matières premières|||P00026|20260110|Achat MP - Fournisseur A|25479.994|0.000|||20260110||TND
+AC|Achats|11|20260110|445000|Etat - TVA déductible|||P00026|20260110|TVA déductible 19% - Fournisseur A|4841.199|0.000|||20260110||TND
+AC|Achats|11|20260110|401000|Fournisseurs|||P00026|20260110|Facture FRN-0100 - Fournisseur A|0.000|30321.193|||20260110||TND
+AC|Achats|12|20260102|601000|Achats matières premières|||P00027|20260102|Achat MP - Fournisseur B|24767.131|0.000|||20260102||TND
+AC|Achats|12|20260102|445000|Etat - TVA déductible|||P00027|20260102|TVA déductible 19% - Fournisseur B|4705.755|0.000|||20260102||TND
+AC|Achats|12|20260102|401000|Fournisseurs|||P00027|20260102|Facture FRN-0101 - Fournisseur B|0.000|29472.886|||20260102||TND
+AC|Achats|13|20260107|601000|Achats matières premières|||P00028|20260107|Achat MP - Fournisseur C|23912.818|0.000|||20260107||TND
+AC|Achats|13|20260107|445000|Etat - TVA déductible|||P00028|20260107|TVA déductible 19% - Fournisseur C|4543.435|0.000|||20260107||TND
+AC|Achats|13|20260107|401000|Fournisseurs|||P00028|20260107|Facture FRN-0102 - Fournisseur C|0.000|28456.253|||20260107||TND
+AC|Achats|14|20260112|601000|Achats matières premières|||P00029|20260112|Achat MP - Fournisseur D|17994.698|0.000|||20260112||TND
+AC|Achats|14|20260112|445000|Etat - TVA déductible|||P00029|20260112|TVA déductible 19% - Fournisseur D|3418.993|0.000|||20260112||TND
+AC|Achats|14|20260112|401000|Fournisseurs|||P00029|20260112|Facture FRN-0103 - Fournisseur D|0.000|21413.691|||20260112||TND
+AC|Achats|15|20260108|601000|Achats matières premières|||P00030|20260108|Achat MP - Fournisseur E|27561.036|0.000|||20260108||TND
+AC|Achats|15|20260108|445000|Etat - TVA déductible|||P00030|20260108|TVA déductible 19% - Fournisseur E|5236.597|0.000|||20260108||TND
+AC|Achats|15|20260108|401000|Fournisseurs|||P00030|20260108|Facture FRN-0104 - Fournisseur E|0.000|32797.633|||20260108||TND
+AC|Achats|16|20260112|601000|Achats matières premières|||P00031|20260112|Achat MP - Fournisseur F|15521.078|0.000|||20260112||TND
+AC|Achats|16|20260112|445000|Etat - TVA déductible|||P00031|20260112|TVA déductible 19% - Fournisseur F|2949.005|0.000|||20260112||TND
+AC|Achats|16|20260112|401000|Fournisseurs|||P00031|20260112|Facture FRN-0105 - Fournisseur F|0.000|18470.083|||20260112||TND
+AC|Achats|17|20260114|601000|Achats matières premières|||P00032|20260114|Achat MP - Fournisseur A|15443.714|0.000|||20260114||TND
+AC|Achats|17|20260114|445000|Etat - TVA déductible|||P00032|20260114|TVA déductible 19% - Fournisseur A|2934.306|0.000|||20260114||TND
+AC|Achats|17|20260114|401000|Fournisseurs|||P00032|20260114|Facture FRN-0106 - Fournisseur A|0.000|18378.020|||20260114||TND
+AC|Achats|18|20260113|601000|Achats matières premières|||P00033|20260113|Achat MP - Fournisseur B|22583.311|0.000|||20260113||TND
+AC|Achats|18|20260113|445000|Etat - TVA déductible|||P00033|20260113|TVA déductible 19% - Fournisseur B|4290.829|0.000|||20260113||TND
+AC|Achats|18|20260113|401000|Fournisseurs|||P00033|20260113|Facture FRN-0107 - Fournisseur B|0.000|26874.140|||20260113||TND
+AC|Achats|19|20260127|601000|Achats matières premières|||P00034|20260127|Achat MP - Fournisseur C|14693.635|0.000|||20260127||TND
+AC|Achats|19|20260127|445000|Etat - TVA déductible|||P00034|20260127|TVA déductible 19% - Fournisseur C|2791.791|0.000|||20260127||TND
+AC|Achats|19|20260127|401000|Fournisseurs|||P00034|20260127|Facture FRN-0108 - Fournisseur C|0.000|17485.426|||20260127||TND
+AC|Achats|20|20260116|601000|Achats matières premières|||P00035|20260116|Achat MP - Fournisseur D|21632.820|0.000|||20260116||TND
+AC|Achats|20|20260116|445000|Etat - TVA déductible|||P00035|20260116|TVA déductible 19% - Fournisseur D|4110.236|0.000|||20260116||TND
+AC|Achats|20|20260116|401000|Fournisseurs|||P00035|20260116|Facture FRN-0109 - Fournisseur D|0.000|25743.056|||20260116||TND
+PA|Paie|21|20260127|641000|Salaires et appointements|||P00036|20260127|Salaires bruts 01/2026|84235.100|0.000|||20260127||TND
+PA|Paie|21|20260127|645000|Charges sociales (patronales CNSS)|||P00036|20260127|Charges patronales CNSS 01/2026|13898.791|0.000|||20260127||TND
+PA|Paie|21|20260127|421000|Personnel - Rémunérations dues|||P00036|20260127|Net à payer personnel|0.000|66124.554|||20260127||TND
+PA|Paie|21|20260127|431000|Sécurité sociale (CNSS)|||P00036|20260127|CNSS à payer|0.000|32009.338|||20260127||TND
+AC|Achats|22|20260122|606100|Fournitures non stockables (électricité)|||P00037|20260122|Electricité STEG|13278.521|0.000|||20260122||TND
+AC|Achats|22|20260122|401000|Fournisseurs|||P00037|20260122|Facture services - Electricité STEG|0.000|13278.521|||20260122||TND
+AC|Achats|23|20260119|606200|Fournitures (eau)|||P00038|20260119|Eau SONEDE|3410.819|0.000|||20260119||TND
+AC|Achats|23|20260119|401000|Fournisseurs|||P00038|20260119|Facture services - Eau SONEDE|0.000|3410.819|||20260119||TND
+AC|Achats|24|20260121|606300|Combustibles (gasoil)|||P00039|20260121|Gasoil flotte transport|22340.349|0.000|||20260121||TND
+AC|Achats|24|20260121|401000|Fournisseurs|||P00039|20260121|Facture services - Gasoil flotte transp|0.000|22340.349|||20260121||TND
+AC|Achats|25|20260112|613000|Locations|||P00040|20260112|Loyer locaux industriels|16364.968|0.000|||20260112||TND
+AC|Achats|25|20260112|401000|Fournisseurs|||P00040|20260112|Facture services - Loyer locaux industr|0.000|16364.968|||20260112||TND
+AC|Achats|26|20260117|616000|Primes d'assurance|||P00041|20260117|Assurances|6854.989|0.000|||20260117||TND
+AC|Achats|26|20260117|401000|Fournisseurs|||P00041|20260117|Facture services - Assurances|0.000|6854.989|||20260117||TND
+AC|Achats|27|20260112|624000|Transport sur ventes|||P00042|20260112|Transport sur ventes|12852.763|0.000|||20260112||TND
+AC|Achats|27|20260112|401000|Fournisseurs|||P00042|20260112|Facture services - Transport sur ventes|0.000|12852.763|||20260112||TND
+AC|Achats|28|20260113|626000|Frais postaux et télécom|||P00043|20260113|Télécom Tunisie Telecom|2732.871|0.000|||20260113||TND
+AC|Achats|28|20260113|401000|Fournisseurs|||P00043|20260113|Facture services - Télécom Tunisie Tele|0.000|2732.871|||20260113||TND
+AC|Achats|29|20260124|627000|Services bancaires|||P00044|20260124|Frais bancaires|1951.560|0.000|||20260124||TND
+AC|Achats|29|20260124|401000|Fournisseurs|||P00044|20260124|Facture services - Frais bancaires|0.000|1951.560|||20260124||TND
+AC|Achats|30|20260121|623000|Publicité et marketing|||P00045|20260121|Marketing et publicité|8719.163|0.000|||20260121||TND
+AC|Achats|30|20260121|401000|Fournisseurs|||P00045|20260121|Facture services - Marketing et publici|0.000|8719.163|||20260121||TND
+AC|Achats|31|20260121|615000|Entretien et réparations|||P00046|20260121|Entretien matériel|6781.690|0.000|||20260121||TND
+AC|Achats|31|20260121|401000|Fournisseurs|||P00046|20260121|Facture services - Entretien matériel|0.000|6781.690|||20260121||TND
+BQ|Banque|32|20260127|401000|Fournisseurs|||P00047|20260127|Règlements fournisseurs 01/2026|168700.936|0.000|||20260127||TND
+BQ|Banque|32|20260127|512100|Banque BIAT - compte courant|||P00047|20260127|Sortie banque BIAT 01|0.000|168700.936|||20260127||TND
+BQ|Banque|33|20260129|512100|Banque BIAT - compte courant|||P00048|20260129|Encaissements clients 01/2026|353285.209|0.000|||20260129||TND
+BQ|Banque|33|20260129|411000|Clients|||P00048|20260129|Règlements clients|0.000|353285.209|||20260129||TND
+BQ|Banque|34|20260105|661000|Charges d'intérêts|||P00049|20260105|Intérêts emprunt BIAT 01/2026|10208.333|0.000|||20260105||TND
+BQ|Banque|34|20260105|512100|Banque BIAT - compte courant|||P00049|20260105|Prélèvement BIAT|0.000|10208.333|||20260105||TND
+VE|Ventes|35|20260222|411000|Clients|||P00050|20260222|Facture VEN-0200 - Client A|38871.429|0.000|||20260222||TND
+VE|Ventes|35|20260222|701000|Ventes de produits finis|||P00050|20260222|Vente produit fini - Client A|0.000|32665.066|||20260222||TND
+VE|Ventes|35|20260222|445700|Etat - TVA collectée|||P00050|20260222|TVA 19% sur vente - Client A|0.000|6206.363|||20260222||TND
+VE|Ventes|36|20260225|411000|Clients|||P00051|20260225|Facture VEN-0201 - Client B|42585.089|0.000|||20260225||TND
+VE|Ventes|36|20260225|701000|Ventes de produits finis|||P00051|20260225|Vente produit fini - Client B|0.000|35785.789|||20260225||TND
+VE|Ventes|36|20260225|445700|Etat - TVA collectée|||P00051|20260225|TVA 19% sur vente - Client B|0.000|6799.300|||20260225||TND
+VE|Ventes|37|20260216|411000|Clients|||P00052|20260216|Facture VEN-0202 - Client C|49372.227|0.000|||20260216||TND
+VE|Ventes|37|20260216|701000|Ventes de produits finis|||P00052|20260216|Vente produit fini - Client C|0.000|41489.266|||20260216||TND
+VE|Ventes|37|20260216|445700|Etat - TVA collectée|||P00052|20260216|TVA 19% sur vente - Client C|0.000|7882.961|||20260216||TND
+VE|Ventes|38|20260222|411000|Clients|||P00053|20260222|Facture VEN-0203 - Client D|64933.453|0.000|||20260222||TND
+VE|Ventes|38|20260222|701000|Ventes de produits finis|||P00053|20260222|Vente produit fini - Client D|0.000|54565.927|||20260222||TND
+VE|Ventes|38|20260222|445700|Etat - TVA collectée|||P00053|20260222|TVA 19% sur vente - Client D|0.000|10367.526|||20260222||TND
+VE|Ventes|39|20260209|411000|Clients|||P00054|20260209|Facture VEN-0204 - Client E|64754.621|0.000|||20260209||TND
+VE|Ventes|39|20260209|701000|Ventes de produits finis|||P00054|20260209|Vente produit fini - Client E|0.000|54415.648|||20260209||TND
+VE|Ventes|39|20260209|445700|Etat - TVA collectée|||P00054|20260209|TVA 19% sur vente - Client E|0.000|10338.973|||20260209||TND
+VE|Ventes|40|20260226|411000|Clients|||P00055|20260226|Facture VEN-0205 - Client F|69361.174|0.000|||20260226||TND
+VE|Ventes|40|20260226|701000|Ventes de produits finis|||P00055|20260226|Vente produit fini - Client F|0.000|58286.701|||20260226||TND
+VE|Ventes|40|20260226|445700|Etat - TVA collectée|||P00055|20260226|TVA 19% sur vente - Client F|0.000|11074.473|||20260226||TND
+VE|Ventes|41|20260209|411000|Clients|||P00056|20260209|Facture VEN-0206 - Client G|71669.988|0.000|||20260209||TND
+VE|Ventes|41|20260209|701000|Ventes de produits finis|||P00056|20260209|Vente produit fini - Client G|0.000|60226.881|||20260209||TND
+VE|Ventes|41|20260209|445700|Etat - TVA collectée|||P00056|20260209|TVA 19% sur vente - Client G|0.000|11443.107|||20260209||TND
+VE|Ventes|42|20260227|411000|Clients|||P00057|20260227|Facture VEN-0207 - Client H|46146.004|0.000|||20260227||TND
+VE|Ventes|42|20260227|701000|Ventes de produits finis|||P00057|20260227|Vente produit fini - Client H|0.000|38778.155|||20260227||TND
+VE|Ventes|42|20260227|445700|Etat - TVA collectée|||P00057|20260227|TVA 19% sur vente - Client H|0.000|7367.849|||20260227||TND
+VE|Ventes|43|20260210|411000|Clients|||P00058|20260210|Facture VEN-0208 - Client A|33581.124|0.000|||20260210||TND
+VE|Ventes|43|20260210|701000|Ventes de produits finis|||P00058|20260210|Vente produit fini - Client A|0.000|28219.432|||20260210||TND
+VE|Ventes|43|20260210|445700|Etat - TVA collectée|||P00058|20260210|TVA 19% sur vente - Client A|0.000|5361.692|||20260210||TND
+VE|Ventes|44|20260220|411000|Clients|||P00059|20260220|Facture VEN-0209 - Client B|74420.494|0.000|||20260220||TND
+VE|Ventes|44|20260220|701000|Ventes de produits finis|||P00059|20260220|Vente produit fini - Client B|0.000|62538.230|||20260220||TND
+VE|Ventes|44|20260220|445700|Etat - TVA collectée|||P00059|20260220|TVA 19% sur vente - Client B|0.000|11882.264|||20260220||TND
+VE|Ventes|45|20260212|411000|Clients|||P00060|20260212|Facture VEN-0210 - Client C|40962.743|0.000|||20260212||TND
+VE|Ventes|45|20260212|701000|Ventes de produits finis|||P00060|20260212|Vente produit fini - Client C|0.000|34422.473|||20260212||TND
+VE|Ventes|45|20260212|445700|Etat - TVA collectée|||P00060|20260212|TVA 19% sur vente - Client C|0.000|6540.270|||20260212||TND
+VE|Ventes|46|20260217|411000|Clients|||P00061|20260217|Facture VEN-0211 - Client D|50187.647|0.000|||20260217||TND
+VE|Ventes|46|20260217|701000|Ventes de produits finis|||P00061|20260217|Vente produit fini - Client D|0.000|42174.493|||20260217||TND
+VE|Ventes|46|20260217|445700|Etat - TVA collectée|||P00061|20260217|TVA 19% sur vente - Client D|0.000|8013.154|||20260217||TND
+AC|Achats|47|20260206|601000|Achats matières premières|||P00062|20260206|Achat MP - Fournisseur A|21685.036|0.000|||20260206||TND
+AC|Achats|47|20260206|445000|Etat - TVA déductible|||P00062|20260206|TVA déductible 19% - Fournisseur A|4120.157|0.000|||20260206||TND
+AC|Achats|47|20260206|401000|Fournisseurs|||P00062|20260206|Facture FRN-0200 - Fournisseur A|0.000|25805.193|||20260206||TND
+AC|Achats|48|20260209|601000|Achats matières premières|||P00063|20260209|Achat MP - Fournisseur B|29915.994|0.000|||20260209||TND
+AC|Achats|48|20260209|445000|Etat - TVA déductible|||P00063|20260209|TVA déductible 19% - Fournisseur B|5684.039|0.000|||20260209||TND
+AC|Achats|48|20260209|401000|Fournisseurs|||P00063|20260209|Facture FRN-0201 - Fournisseur B|0.000|35600.033|||20260209||TND
+AC|Achats|49|20260219|601000|Achats matières premières|||P00064|20260219|Achat MP - Fournisseur C|21648.372|0.000|||20260219||TND
+AC|Achats|49|20260219|445000|Etat - TVA déductible|||P00064|20260219|TVA déductible 19% - Fournisseur C|4113.191|0.000|||20260219||TND
+AC|Achats|49|20260219|401000|Fournisseurs|||P00064|20260219|Facture FRN-0202 - Fournisseur C|0.000|25761.563|||20260219||TND
+AC|Achats|50|20260220|601000|Achats matières premières|||P00065|20260220|Achat MP - Fournisseur D|24488.990|0.000|||20260220||TND
+AC|Achats|50|20260220|445000|Etat - TVA déductible|||P00065|20260220|TVA déductible 19% - Fournisseur D|4652.908|0.000|||20260220||TND
+AC|Achats|50|20260220|401000|Fournisseurs|||P00065|20260220|Facture FRN-0203 - Fournisseur D|0.000|29141.898|||20260220||TND
+AC|Achats|51|20260220|601000|Achats matières premières|||P00066|20260220|Achat MP - Fournisseur E|23991.245|0.000|||20260220||TND
+AC|Achats|51|20260220|445000|Etat - TVA déductible|||P00066|20260220|TVA déductible 19% - Fournisseur E|4558.337|0.000|||20260220||TND
+AC|Achats|51|20260220|401000|Fournisseurs|||P00066|20260220|Facture FRN-0204 - Fournisseur E|0.000|28549.582|||20260220||TND
+AC|Achats|52|20260209|601000|Achats matières premières|||P00067|20260209|Achat MP - Fournisseur F|34242.042|0.000|||20260209||TND
+AC|Achats|52|20260209|445000|Etat - TVA déductible|||P00067|20260209|TVA déductible 19% - Fournisseur F|6505.988|0.000|||20260209||TND
+AC|Achats|52|20260209|401000|Fournisseurs|||P00067|20260209|Facture FRN-0205 - Fournisseur F|0.000|40748.030|||20260209||TND
+AC|Achats|53|20260206|601000|Achats matières premières|||P00068|20260206|Achat MP - Fournisseur A|25879.235|0.000|||20260206||TND
+AC|Achats|53|20260206|445000|Etat - TVA déductible|||P00068|20260206|TVA déductible 19% - Fournisseur A|4917.055|0.000|||20260206||TND
+AC|Achats|53|20260206|401000|Fournisseurs|||P00068|20260206|Facture FRN-0206 - Fournisseur A|0.000|30796.290|||20260206||TND
+AC|Achats|54|20260204|601000|Achats matières premières|||P00069|20260204|Achat MP - Fournisseur B|30101.032|0.000|||20260204||TND
+AC|Achats|54|20260204|445000|Etat - TVA déductible|||P00069|20260204|TVA déductible 19% - Fournisseur B|5719.196|0.000|||20260204||TND
+AC|Achats|54|20260204|401000|Fournisseurs|||P00069|20260204|Facture FRN-0207 - Fournisseur B|0.000|35820.228|||20260204||TND
+AC|Achats|55|20260205|601000|Achats matières premières|||P00070|20260205|Achat MP - Fournisseur C|19764.248|0.000|||20260205||TND
+AC|Achats|55|20260205|445000|Etat - TVA déductible|||P00070|20260205|TVA déductible 19% - Fournisseur C|3755.207|0.000|||20260205||TND
+AC|Achats|55|20260205|401000|Fournisseurs|||P00070|20260205|Facture FRN-0208 - Fournisseur C|0.000|23519.455|||20260205||TND
+PA|Paie|56|20260227|641000|Salaires et appointements|||P00071|20260227|Salaires bruts 02/2026|85503.320|0.000|||20260227||TND
+PA|Paie|56|20260227|645000|Charges sociales (patronales CNSS)|||P00071|20260227|Charges patronales CNSS 02/2026|14108.048|0.000|||20260227||TND
+PA|Paie|56|20260227|421000|Personnel - Rémunérations dues|||P00071|20260227|Net à payer personnel|0.000|67120.106|||20260227||TND
+PA|Paie|56|20260227|431000|Sécurité sociale (CNSS)|||P00071|20260227|CNSS à payer|0.000|32491.262|||20260227||TND
+AC|Achats|57|20260215|606100|Fournitures non stockables (électricité)|||P00072|20260215|Electricité STEG|15347.030|0.000|||20260215||TND
+AC|Achats|57|20260215|401000|Fournisseurs|||P00072|20260215|Facture services - Electricité STEG|0.000|15347.030|||20260215||TND
+AC|Achats|58|20260223|606200|Fournitures (eau)|||P00073|20260223|Eau SONEDE|3261.702|0.000|||20260223||TND
+AC|Achats|58|20260223|401000|Fournisseurs|||P00073|20260223|Facture services - Eau SONEDE|0.000|3261.702|||20260223||TND
+AC|Achats|59|20260222|606300|Combustibles (gasoil)|||P00074|20260222|Gasoil flotte transport|21479.125|0.000|||20260222||TND
+AC|Achats|59|20260222|401000|Fournisseurs|||P00074|20260222|Facture services - Gasoil flotte transp|0.000|21479.125|||20260222||TND
+AC|Achats|60|20260224|613000|Locations|||P00075|20260224|Loyer locaux industriels|18104.812|0.000|||20260224||TND
+AC|Achats|60|20260224|401000|Fournisseurs|||P00075|20260224|Facture services - Loyer locaux industr|0.000|18104.812|||20260224||TND
+AC|Achats|61|20260227|616000|Primes d'assurance|||P00076|20260227|Assurances|6969.014|0.000|||20260227||TND
+AC|Achats|61|20260227|401000|Fournisseurs|||P00076|20260227|Facture services - Assurances|0.000|6969.014|||20260227||TND
+AC|Achats|62|20260210|624000|Transport sur ventes|||P00077|20260210|Transport sur ventes|12432.680|0.000|||20260210||TND
+AC|Achats|62|20260210|401000|Fournisseurs|||P00077|20260210|Facture services - Transport sur ventes|0.000|12432.680|||20260210||TND
+AC|Achats|63|20260213|626000|Frais postaux et télécom|||P00078|20260213|Télécom Tunisie Telecom|2901.758|0.000|||20260213||TND
+AC|Achats|63|20260213|401000|Fournisseurs|||P00078|20260213|Facture services - Télécom Tunisie Tele|0.000|2901.758|||20260213||TND
+AC|Achats|64|20260227|627000|Services bancaires|||P00079|20260227|Frais bancaires|1995.334|0.000|||20260227||TND
+AC|Achats|64|20260227|401000|Fournisseurs|||P00079|20260227|Facture services - Frais bancaires|0.000|1995.334|||20260227||TND
+AC|Achats|65|20260220|623000|Publicité et marketing|||P00080|20260220|Marketing et publicité|8623.603|0.000|||20260220||TND
+AC|Achats|65|20260220|401000|Fournisseurs|||P00080|20260220|Facture services - Marketing et publici|0.000|8623.603|||20260220||TND
+AC|Achats|66|20260223|615000|Entretien et réparations|||P00081|20260223|Entretien matériel|6707.747|0.000|||20260223||TND
+AC|Achats|66|20260223|401000|Fournisseurs|||P00081|20260223|Facture services - Entretien matériel|0.000|6707.747|||20260223||TND
+BQ|Banque|67|20260227|401000|Fournisseurs|||P00082|20260227|Règlements fournisseurs 02/2026|180253.287|0.000|||20260227||TND
+BQ|Banque|67|20260227|512100|Banque BIAT - compte courant|||P00082|20260227|Sortie banque BIAT 02|0.000|180253.287|||20260227||TND
+BQ|Banque|68|20260228|512100|Banque BIAT - compte courant|||P00083|20260228|Encaissements clients 02/2026|332691.700|0.000|||20260228||TND
+BQ|Banque|68|20260228|411000|Clients|||P00083|20260228|Règlements clients|0.000|332691.700|||20260228||TND
+BQ|Banque|69|20260205|661000|Charges d'intérêts|||P00084|20260205|Intérêts emprunt BIAT 02/2026|10208.333|0.000|||20260205||TND
+BQ|Banque|69|20260205|512100|Banque BIAT - compte courant|||P00084|20260205|Prélèvement BIAT|0.000|10208.333|||20260205||TND
+VE|Ventes|70|20260326|411000|Clients|||P00085|20260326|Facture VEN-0300 - Client A|37529.765|0.000|||20260326||TND
+VE|Ventes|70|20260326|701000|Ventes de produits finis|||P00085|20260326|Vente produit fini - Client A|0.000|31537.618|||20260326||TND
+VE|Ventes|70|20260326|445700|Etat - TVA collectée|||P00085|20260326|TVA 19% sur vente - Client A|0.000|5992.147|||20260326||TND
+VE|Ventes|71|20260305|411000|Clients|||P00086|20260305|Facture VEN-0301 - Client B|70876.625|0.000|||20260305||TND
+VE|Ventes|71|20260305|701000|Ventes de produits finis|||P00086|20260305|Vente produit fini - Client B|0.000|59560.189|||20260305||TND
+VE|Ventes|71|20260305|445700|Etat - TVA collectée|||P00086|20260305|TVA 19% sur vente - Client B|0.000|11316.436|||20260305||TND
+VE|Ventes|72|20260311|411000|Clients|||P00087|20260311|Facture VEN-0302 - Client C|69486.138|0.000|||20260311||TND
+VE|Ventes|72|20260311|701000|Ventes de produits finis|||P00087|20260311|Vente produit fini - Client C|0.000|58391.713|||20260311||TND
+VE|Ventes|72|20260311|445700|Etat - TVA collectée|||P00087|20260311|TVA 19% sur vente - Client C|0.000|11094.425|||20260311||TND
+VE|Ventes|73|20260318|411000|Clients|||P00088|20260318|Facture VEN-0303 - Client D|58270.416|0.000|||20260318||TND
+VE|Ventes|73|20260318|701000|Ventes de produits finis|||P00088|20260318|Vente produit fini - Client D|0.000|48966.736|||20260318||TND
+VE|Ventes|73|20260318|445700|Etat - TVA collectée|||P00088|20260318|TVA 19% sur vente - Client D|0.000|9303.680|||20260318||TND
+VE|Ventes|74|20260306|411000|Clients|||P00089|20260306|Facture VEN-0304 - Client E|46941.078|0.000|||20260306||TND
+VE|Ventes|74|20260306|701000|Ventes de produits finis|||P00089|20260306|Vente produit fini - Client E|0.000|39446.284|||20260306||TND
+VE|Ventes|74|20260306|445700|Etat - TVA collectée|||P00089|20260306|TVA 19% sur vente - Client E|0.000|7494.794|||20260306||TND
+VE|Ventes|75|20260307|411000|Clients|||P00090|20260307|Facture VEN-0305 - Client F|54916.233|0.000|||20260307||TND
+VE|Ventes|75|20260307|701000|Ventes de produits finis|||P00090|20260307|Vente produit fini - Client F|0.000|46148.095|||20260307||TND
+VE|Ventes|75|20260307|445700|Etat - TVA collectée|||P00090|20260307|TVA 19% sur vente - Client F|0.000|8768.138|||20260307||TND
+VE|Ventes|76|20260326|411000|Clients|||P00091|20260326|Facture VEN-0306 - Client G|73378.869|0.000|||20260326||TND
+VE|Ventes|76|20260326|701000|Ventes de produits finis|||P00091|20260326|Vente produit fini - Client G|0.000|61662.915|||20260326||TND
+VE|Ventes|76|20260326|445700|Etat - TVA collectée|||P00091|20260326|TVA 19% sur vente - Client G|0.000|11715.954|||20260326||TND
+VE|Ventes|77|20260302|411000|Clients|||P00092|20260302|Facture VEN-0307 - Client H|57787.196|0.000|||20260302||TND
+VE|Ventes|77|20260302|701000|Ventes de produits finis|||P00092|20260302|Vente produit fini - Client H|0.000|48560.669|||20260302||TND
+VE|Ventes|77|20260302|445700|Etat - TVA collectée|||P00092|20260302|TVA 19% sur vente - Client H|0.000|9226.527|||20260302||TND
+VE|Ventes|78|20260317|411000|Clients|||P00093|20260317|Facture VEN-0308 - Client A|29857.781|0.000|||20260317||TND
+VE|Ventes|78|20260317|701000|Ventes de produits finis|||P00093|20260317|Vente produit fini - Client A|0.000|25090.572|||20260317||TND
+VE|Ventes|78|20260317|445700|Etat - TVA collectée|||P00093|20260317|TVA 19% sur vente - Client A|0.000|4767.209|||20260317||TND
+VE|Ventes|79|20260313|411000|Clients|||P00094|20260313|Facture VEN-0309 - Client B|71272.011|0.000|||20260313||TND
+VE|Ventes|79|20260313|701000|Ventes de produits finis|||P00094|20260313|Vente produit fini - Client B|0.000|59892.446|||20260313||TND
+VE|Ventes|79|20260313|445700|Etat - TVA collectée|||P00094|20260313|TVA 19% sur vente - Client B|0.000|11379.565|||20260313||TND
+VE|Ventes|80|20260327|411000|Clients|||P00095|20260327|Facture VEN-0310 - Client C|43740.718|0.000|||20260327||TND
+VE|Ventes|80|20260327|701000|Ventes de produits finis|||P00095|20260327|Vente produit fini - Client C|0.000|36756.906|||20260327||TND
+VE|Ventes|80|20260327|445700|Etat - TVA collectée|||P00095|20260327|TVA 19% sur vente - Client C|0.000|6983.812|||20260327||TND
+VE|Ventes|81|20260303|411000|Clients|||P00096|20260303|Facture VEN-0311 - Client D|40528.655|0.000|||20260303||TND
+VE|Ventes|81|20260303|701000|Ventes de produits finis|||P00096|20260303|Vente produit fini - Client D|0.000|34057.693|||20260303||TND
+VE|Ventes|81|20260303|445700|Etat - TVA collectée|||P00096|20260303|TVA 19% sur vente - Client D|0.000|6470.962|||20260303||TND
+AC|Achats|82|20260304|601000|Achats matières premières|||P00097|20260304|Achat MP - Fournisseur A|16406.765|0.000|||20260304||TND
+AC|Achats|82|20260304|445000|Etat - TVA déductible|||P00097|20260304|TVA déductible 19% - Fournisseur A|3117.285|0.000|||20260304||TND
+AC|Achats|82|20260304|401000|Fournisseurs|||P00097|20260304|Facture FRN-0300 - Fournisseur A|0.000|19524.050|||20260304||TND
+AC|Achats|83|20260317|601000|Achats matières premières|||P00098|20260317|Achat MP - Fournisseur B|27444.362|0.000|||20260317||TND
+AC|Achats|83|20260317|445000|Etat - TVA déductible|||P00098|20260317|TVA déductible 19% - Fournisseur B|5214.429|0.000|||20260317||TND
+AC|Achats|83|20260317|401000|Fournisseurs|||P00098|20260317|Facture FRN-0301 - Fournisseur B|0.000|32658.791|||20260317||TND
+AC|Achats|84|20260326|601000|Achats matières premières|||P00099|20260326|Achat MP - Fournisseur C|23162.778|0.000|||20260326||TND
+AC|Achats|84|20260326|445000|Etat - TVA déductible|||P00099|20260326|TVA déductible 19% - Fournisseur C|4400.928|0.000|||20260326||TND
+AC|Achats|84|20260326|401000|Fournisseurs|||P00099|20260326|Facture FRN-0302 - Fournisseur C|0.000|27563.706|||20260326||TND
+AC|Achats|85|20260306|601000|Achats matières premières|||P00100|20260306|Achat MP - Fournisseur D|17052.636|0.000|||20260306||TND
+AC|Achats|85|20260306|445000|Etat - TVA déductible|||P00100|20260306|TVA déductible 19% - Fournisseur D|3240.001|0.000|||20260306||TND
+AC|Achats|85|20260306|401000|Fournisseurs|||P00100|20260306|Facture FRN-0303 - Fournisseur D|0.000|20292.637|||20260306||TND
+AC|Achats|86|20260317|601000|Achats matières premières|||P00101|20260317|Achat MP - Fournisseur E|29421.441|0.000|||20260317||TND
+AC|Achats|86|20260317|445000|Etat - TVA déductible|||P00101|20260317|TVA déductible 19% - Fournisseur E|5590.074|0.000|||20260317||TND
+AC|Achats|86|20260317|401000|Fournisseurs|||P00101|20260317|Facture FRN-0304 - Fournisseur E|0.000|35011.515|||20260317||TND
+AC|Achats|87|20260307|601000|Achats matières premières|||P00102|20260307|Achat MP - Fournisseur F|19117.967|0.000|||20260307||TND
+AC|Achats|87|20260307|445000|Etat - TVA déductible|||P00102|20260307|TVA déductible 19% - Fournisseur F|3632.414|0.000|||20260307||TND
+AC|Achats|87|20260307|401000|Fournisseurs|||P00102|20260307|Facture FRN-0305 - Fournisseur F|0.000|22750.381|||20260307||TND
+AC|Achats|88|20260321|601000|Achats matières premières|||P00103|20260321|Achat MP - Fournisseur A|21506.946|0.000|||20260321||TND
+AC|Achats|88|20260321|445000|Etat - TVA déductible|||P00103|20260321|TVA déductible 19% - Fournisseur A|4086.320|0.000|||20260321||TND
+AC|Achats|88|20260321|401000|Fournisseurs|||P00103|20260321|Facture FRN-0306 - Fournisseur A|0.000|25593.266|||20260321||TND
+AC|Achats|89|20260308|601000|Achats matières premières|||P00104|20260308|Achat MP - Fournisseur B|29150.398|0.000|||20260308||TND
+AC|Achats|89|20260308|445000|Etat - TVA déductible|||P00104|20260308|TVA déductible 19% - Fournisseur B|5538.576|0.000|||20260308||TND
+AC|Achats|89|20260308|401000|Fournisseurs|||P00104|20260308|Facture FRN-0307 - Fournisseur B|0.000|34688.974|||20260308||TND
+AC|Achats|90|20260326|601000|Achats matières premières|||P00105|20260326|Achat MP - Fournisseur C|26143.308|0.000|||20260326||TND
+AC|Achats|90|20260326|445000|Etat - TVA déductible|||P00105|20260326|TVA déductible 19% - Fournisseur C|4967.229|0.000|||20260326||TND
+AC|Achats|90|20260326|401000|Fournisseurs|||P00105|20260326|Facture FRN-0308 - Fournisseur C|0.000|31110.537|||20260326||TND
+AC|Achats|91|20260308|601000|Achats matières premières|||P00106|20260308|Achat MP - Fournisseur D|25886.669|0.000|||20260308||TND
+AC|Achats|91|20260308|445000|Etat - TVA déductible|||P00106|20260308|TVA déductible 19% - Fournisseur D|4918.467|0.000|||20260308||TND
+AC|Achats|91|20260308|401000|Fournisseurs|||P00106|20260308|Facture FRN-0309 - Fournisseur D|0.000|30805.136|||20260308||TND
+PA|Paie|92|20260327|641000|Salaires et appointements|||P00107|20260327|Salaires bruts 03/2026|85746.914|0.000|||20260327||TND
+PA|Paie|92|20260327|645000|Charges sociales (patronales CNSS)|||P00107|20260327|Charges patronales CNSS 03/2026|14148.241|0.000|||20260327||TND
+PA|Paie|92|20260327|421000|Personnel - Rémunérations dues|||P00107|20260327|Net à payer personnel|0.000|67311.327|||20260327||TND
+PA|Paie|92|20260327|431000|Sécurité sociale (CNSS)|||P00107|20260327|CNSS à payer|0.000|32583.827|||20260327||TND
+AC|Achats|93|20260322|606100|Fournitures non stockables (électricité)|||P00108|20260322|Electricité STEG|15935.933|0.000|||20260322||TND
+AC|Achats|93|20260322|401000|Fournisseurs|||P00108|20260322|Facture services - Electricité STEG|0.000|15935.933|||20260322||TND
+AC|Achats|94|20260321|606200|Fournitures (eau)|||P00109|20260321|Eau SONEDE|3160.384|0.000|||20260321||TND
+AC|Achats|94|20260321|401000|Fournisseurs|||P00109|20260321|Facture services - Eau SONEDE|0.000|3160.384|||20260321||TND
+AC|Achats|95|20260326|606300|Combustibles (gasoil)|||P00110|20260326|Gasoil flotte transport|21786.539|0.000|||20260326||TND
+AC|Achats|95|20260326|401000|Fournisseurs|||P00110|20260326|Facture services - Gasoil flotte transp|0.000|21786.539|||20260326||TND
+AC|Achats|96|20260317|613000|Locations|||P00111|20260317|Loyer locaux industriels|17008.910|0.000|||20260317||TND
+AC|Achats|96|20260317|401000|Fournisseurs|||P00111|20260317|Facture services - Loyer locaux industr|0.000|17008.910|||20260317||TND
+AC|Achats|97|20260320|616000|Primes d'assurance|||P00112|20260320|Assurances|5877.345|0.000|||20260320||TND
+AC|Achats|97|20260320|401000|Fournisseurs|||P00112|20260320|Facture services - Assurances|0.000|5877.345|||20260320||TND
+AC|Achats|98|20260327|624000|Transport sur ventes|||P00113|20260327|Transport sur ventes|11352.275|0.000|||20260327||TND
+AC|Achats|98|20260327|401000|Fournisseurs|||P00113|20260327|Facture services - Transport sur ventes|0.000|11352.275|||20260327||TND
+AC|Achats|99|20260317|626000|Frais postaux et télécom|||P00114|20260317|Télécom Tunisie Telecom|2524.027|0.000|||20260317||TND
+AC|Achats|99|20260317|401000|Fournisseurs|||P00114|20260317|Facture services - Télécom Tunisie Tele|0.000|2524.027|||20260317||TND
+AC|Achats|100|20260311|627000|Services bancaires|||P00115|20260311|Frais bancaires|1796.998|0.000|||20260311||TND
+AC|Achats|100|20260311|401000|Fournisseurs|||P00115|20260311|Facture services - Frais bancaires|0.000|1796.998|||20260311||TND
+AC|Achats|101|20260311|623000|Publicité et marketing|||P00116|20260311|Marketing et publicité|10022.518|0.000|||20260311||TND
+AC|Achats|101|20260311|401000|Fournisseurs|||P00116|20260311|Facture services - Marketing et publici|0.000|10022.518|||20260311||TND
+AC|Achats|102|20260312|615000|Entretien et réparations|||P00117|20260312|Entretien matériel|7220.385|0.000|||20260312||TND
+AC|Achats|102|20260312|401000|Fournisseurs|||P00117|20260312|Facture services - Entretien matériel|0.000|7220.385|||20260312||TND
+BQ|Banque|103|20260327|401000|Fournisseurs|||P00118|20260327|Règlements fournisseurs 03/2026|177534.351|0.000|||20260327||TND
+BQ|Banque|103|20260327|512100|Banque BIAT - compte courant|||P00118|20260327|Sortie banque BIAT 03|0.000|177534.351|||20260327||TND
+BQ|Banque|104|20260329|512100|Banque BIAT - compte courant|||P00119|20260329|Encaissements clients 03/2026|318109.361|0.000|||20260329||TND
+BQ|Banque|104|20260329|411000|Clients|||P00119|20260329|Règlements clients|0.000|318109.361|||20260329||TND
+BQ|Banque|105|20260305|661000|Charges d'intérêts|||P00120|20260305|Intérêts emprunt BIAT 03/2026|10208.333|0.000|||20260305||TND
+BQ|Banque|105|20260305|512100|Banque BIAT - compte courant|||P00120|20260305|Prélèvement BIAT|0.000|10208.333|||20260305||TND
+OD|Opérations diverses|106|20260330|681000|Dotations aux amortissements|||P00121|20260330|Dotation amortissements Q1 2026|92500.000|0.000|||20260330||TND
+OD|Opérations diverses|106|20260330|281500|Amortissements matériel industriel|||P00121|20260330|Amortissement matériel industriel Q1|0.000|60125.000|||20260330||TND
+OD|Opérations diverses|106|20260330|281300|Amortissements constructions|||P00121|20260330|Amortissement constructions Q1|0.000|32375.000|||20260330||TND
+VE|Ventes|107|20260420|411000|Clients|||P00122|20260420|Facture VEN-0400 - Client A|49249.420|0.000|||20260420||TND
+VE|Ventes|107|20260420|701000|Ventes de produits finis|||P00122|20260420|Vente produit fini - Client A|0.000|41386.067|||20260420||TND
+VE|Ventes|107|20260420|445700|Etat - TVA collectée|||P00122|20260420|TVA 19% sur vente - Client A|0.000|7863.353|||20260420||TND
+VE|Ventes|108|20260427|411000|Clients|||P00123|20260427|Facture VEN-0401 - Client B|49263.281|0.000|||20260427||TND
+VE|Ventes|108|20260427|701000|Ventes de produits finis|||P00123|20260427|Vente produit fini - Client B|0.000|41397.715|||20260427||TND
+VE|Ventes|108|20260427|445700|Etat - TVA collectée|||P00123|20260427|TVA 19% sur vente - Client B|0.000|7865.566|||20260427||TND
+VE|Ventes|109|20260415|411000|Clients|||P00124|20260415|Facture VEN-0402 - Client C|36289.997|0.000|||20260415||TND
+VE|Ventes|109|20260415|701000|Ventes de produits finis|||P00124|20260415|Vente produit fini - Client C|0.000|30495.796|||20260415||TND
+VE|Ventes|109|20260415|445700|Etat - TVA collectée|||P00124|20260415|TVA 19% sur vente - Client C|0.000|5794.201|||20260415||TND
+VE|Ventes|110|20260405|411000|Clients|||P00125|20260405|Facture VEN-0403 - Client D|57803.528|0.000|||20260405||TND
+VE|Ventes|110|20260405|701000|Ventes de produits finis|||P00125|20260405|Vente produit fini - Client D|0.000|48574.393|||20260405||TND
+VE|Ventes|110|20260405|445700|Etat - TVA collectée|||P00125|20260405|TVA 19% sur vente - Client D|0.000|9229.135|||20260405||TND
+VE|Ventes|111|20260413|411000|Clients|||P00126|20260413|Facture VEN-0404 - Client E|46995.445|0.000|||20260413||TND
+VE|Ventes|111|20260413|701000|Ventes de produits finis|||P00126|20260413|Vente produit fini - Client E|0.000|39491.971|||20260413||TND
+VE|Ventes|111|20260413|445700|Etat - TVA collectée|||P00126|20260413|TVA 19% sur vente - Client E|0.000|7503.474|||20260413||TND
+VE|Ventes|112|20260416|411000|Clients|||P00127|20260416|Facture VEN-0405 - Client F|67208.965|0.000|||20260416||TND
+VE|Ventes|112|20260416|701000|Ventes de produits finis|||P00127|20260416|Vente produit fini - Client F|0.000|56478.122|||20260416||TND
+VE|Ventes|112|20260416|445700|Etat - TVA collectée|||P00127|20260416|TVA 19% sur vente - Client F|0.000|10730.843|||20260416||TND
+VE|Ventes|113|20260403|411000|Clients|||P00128|20260403|Facture VEN-0406 - Client G|58463.837|0.000|||20260403||TND
+VE|Ventes|113|20260403|701000|Ventes de produits finis|||P00128|20260403|Vente produit fini - Client G|0.000|49129.275|||20260403||TND
+VE|Ventes|113|20260403|445700|Etat - TVA collectée|||P00128|20260403|TVA 19% sur vente - Client G|0.000|9334.562|||20260403||TND
+VE|Ventes|114|20260422|411000|Clients|||P00129|20260422|Facture VEN-0407 - Client H|32066.378|0.000|||20260422||TND
+VE|Ventes|114|20260422|701000|Ventes de produits finis|||P00129|20260422|Vente produit fini - Client H|0.000|26946.536|||20260422||TND
+VE|Ventes|114|20260422|445700|Etat - TVA collectée|||P00129|20260422|TVA 19% sur vente - Client H|0.000|5119.842|||20260422||TND
+VE|Ventes|115|20260414|411000|Clients|||P00130|20260414|Facture VEN-0408 - Client A|60982.115|0.000|||20260414||TND
+VE|Ventes|115|20260414|701000|Ventes de produits finis|||P00130|20260414|Vente produit fini - Client A|0.000|51245.475|||20260414||TND
+VE|Ventes|115|20260414|445700|Etat - TVA collectée|||P00130|20260414|TVA 19% sur vente - Client A|0.000|9736.640|||20260414||TND
+VE|Ventes|116|20260427|411000|Clients|||P00131|20260427|Facture VEN-0409 - Client B|67109.600|0.000|||20260427||TND
+VE|Ventes|116|20260427|701000|Ventes de produits finis|||P00131|20260427|Vente produit fini - Client B|0.000|56394.622|||20260427||TND
+VE|Ventes|116|20260427|445700|Etat - TVA collectée|||P00131|20260427|TVA 19% sur vente - Client B|0.000|10714.978|||20260427||TND
+VE|Ventes|117|20260409|411000|Clients|||P00132|20260409|Facture VEN-0410 - Client C|36344.183|0.000|||20260409||TND
+VE|Ventes|117|20260409|701000|Ventes de produits finis|||P00132|20260409|Vente produit fini - Client C|0.000|30541.330|||20260409||TND
+VE|Ventes|117|20260409|445700|Etat - TVA collectée|||P00132|20260409|TVA 19% sur vente - Client C|0.000|5802.853|||20260409||TND
+VE|Ventes|118|20260419|411000|Clients|||P00133|20260419|Facture VEN-0411 - Client D|48144.871|0.000|||20260419||TND
+VE|Ventes|118|20260419|701000|Ventes de produits finis|||P00133|20260419|Vente produit fini - Client D|0.000|40457.875|||20260419||TND
+VE|Ventes|118|20260419|445700|Etat - TVA collectée|||P00133|20260419|TVA 19% sur vente - Client D|0.000|7686.996|||20260419||TND
+AC|Achats|119|20260407|601000|Achats matières premières|||P00134|20260407|Achat MP - Fournisseur A|21845.419|0.000|||20260407||TND
+AC|Achats|119|20260407|445000|Etat - TVA déductible|||P00134|20260407|TVA déductible 19% - Fournisseur A|4150.630|0.000|||20260407||TND
+AC|Achats|119|20260407|401000|Fournisseurs|||P00134|20260407|Facture FRN-0400 - Fournisseur A|0.000|25996.049|||20260407||TND
+AC|Achats|120|20260409|601000|Achats matières premières|||P00135|20260409|Achat MP - Fournisseur B|32027.755|0.000|||20260409||TND
+AC|Achats|120|20260409|445000|Etat - TVA déductible|||P00135|20260409|TVA déductible 19% - Fournisseur B|6085.273|0.000|||20260409||TND
+AC|Achats|120|20260409|401000|Fournisseurs|||P00135|20260409|Facture FRN-0401 - Fournisseur B|0.000|38113.028|||20260409||TND
+AC|Achats|121|20260404|601000|Achats matières premières|||P00136|20260404|Achat MP - Fournisseur C|24657.554|0.000|||20260404||TND
+AC|Achats|121|20260404|445000|Etat - TVA déductible|||P00136|20260404|TVA déductible 19% - Fournisseur C|4684.935|0.000|||20260404||TND
+AC|Achats|121|20260404|401000|Fournisseurs|||P00136|20260404|Facture FRN-0402 - Fournisseur C|0.000|29342.489|||20260404||TND
+AC|Achats|122|20260419|601000|Achats matières premières|||P00137|20260419|Achat MP - Fournisseur D|18759.037|0.000|||20260419||TND
+AC|Achats|122|20260419|445000|Etat - TVA déductible|||P00137|20260419|TVA déductible 19% - Fournisseur D|3564.217|0.000|||20260419||TND
+AC|Achats|122|20260419|401000|Fournisseurs|||P00137|20260419|Facture FRN-0403 - Fournisseur D|0.000|22323.254|||20260419||TND
+AC|Achats|123|20260422|601000|Achats matières premières|||P00138|20260422|Achat MP - Fournisseur E|34160.048|0.000|||20260422||TND
+AC|Achats|123|20260422|445000|Etat - TVA déductible|||P00138|20260422|TVA déductible 19% - Fournisseur E|6490.409|0.000|||20260422||TND
+AC|Achats|123|20260422|401000|Fournisseurs|||P00138|20260422|Facture FRN-0404 - Fournisseur E|0.000|40650.457|||20260422||TND
+AC|Achats|124|20260402|601000|Achats matières premières|||P00139|20260402|Achat MP - Fournisseur F|33642.573|0.000|||20260402||TND
+AC|Achats|124|20260402|445000|Etat - TVA déductible|||P00139|20260402|TVA déductible 19% - Fournisseur F|6392.089|0.000|||20260402||TND
+AC|Achats|124|20260402|401000|Fournisseurs|||P00139|20260402|Facture FRN-0405 - Fournisseur F|0.000|40034.662|||20260402||TND
+AC|Achats|125|20260426|601000|Achats matières premières|||P00140|20260426|Achat MP - Fournisseur A|31587.099|0.000|||20260426||TND
+AC|Achats|125|20260426|445000|Etat - TVA déductible|||P00140|20260426|TVA déductible 19% - Fournisseur A|6001.549|0.000|||20260426||TND
+AC|Achats|125|20260426|401000|Fournisseurs|||P00140|20260426|Facture FRN-0406 - Fournisseur A|0.000|37588.648|||20260426||TND
+AC|Achats|126|20260407|601000|Achats matières premières|||P00141|20260407|Achat MP - Fournisseur B|24030.207|0.000|||20260407||TND
+AC|Achats|126|20260407|445000|Etat - TVA déductible|||P00141|20260407|TVA déductible 19% - Fournisseur B|4565.739|0.000|||20260407||TND
+AC|Achats|126|20260407|401000|Fournisseurs|||P00141|20260407|Facture FRN-0407 - Fournisseur B|0.000|28595.946|||20260407||TND
+AC|Achats|127|20260417|601000|Achats matières premières|||P00142|20260417|Achat MP - Fournisseur C|20738.273|0.000|||20260417||TND
+AC|Achats|127|20260417|445000|Etat - TVA déductible|||P00142|20260417|TVA déductible 19% - Fournisseur C|3940.272|0.000|||20260417||TND
+AC|Achats|127|20260417|401000|Fournisseurs|||P00142|20260417|Facture FRN-0408 - Fournisseur C|0.000|24678.545|||20260417||TND
+PA|Paie|128|20260427|641000|Salaires et appointements|||P00143|20260427|Salaires bruts 04/2026|85133.395|0.000|||20260427||TND
+PA|Paie|128|20260427|645000|Charges sociales (patronales CNSS)|||P00143|20260427|Charges patronales CNSS 04/2026|14047.010|0.000|||20260427||TND
+PA|Paie|128|20260427|421000|Personnel - Rémunérations dues|||P00143|20260427|Net à payer personnel|0.000|66829.715|||20260427||TND
+PA|Paie|128|20260427|431000|Sécurité sociale (CNSS)|||P00143|20260427|CNSS à payer|0.000|32350.690|||20260427||TND
+AC|Achats|129|20260422|606100|Fournitures non stockables (électricité)|||P00144|20260422|Electricité STEG|15667.084|0.000|||20260422||TND
+AC|Achats|129|20260422|401000|Fournisseurs|||P00144|20260422|Facture services - Electricité STEG|0.000|15667.084|||20260422||TND
+AC|Achats|130|20260415|606200|Fournitures (eau)|||P00145|20260415|Eau SONEDE|3122.543|0.000|||20260415||TND
+AC|Achats|130|20260415|401000|Fournisseurs|||P00145|20260415|Facture services - Eau SONEDE|0.000|3122.543|||20260415||TND
+AC|Achats|131|20260422|606300|Combustibles (gasoil)|||P00146|20260422|Gasoil flotte transport|20966.893|0.000|||20260422||TND
+AC|Achats|131|20260422|401000|Fournisseurs|||P00146|20260422|Facture services - Gasoil flotte transp|0.000|20966.893|||20260422||TND
+AC|Achats|132|20260424|613000|Locations|||P00147|20260424|Loyer locaux industriels|17226.897|0.000|||20260424||TND
+AC|Achats|132|20260424|401000|Fournisseurs|||P00147|20260424|Facture services - Loyer locaux industr|0.000|17226.897|||20260424||TND
+AC|Achats|133|20260427|616000|Primes d'assurance|||P00148|20260427|Assurances|6710.433|0.000|||20260427||TND
+AC|Achats|133|20260427|401000|Fournisseurs|||P00148|20260427|Facture services - Assurances|0.000|6710.433|||20260427||TND
+AC|Achats|134|20260425|624000|Transport sur ventes|||P00149|20260425|Transport sur ventes|11171.512|0.000|||20260425||TND
+AC|Achats|134|20260425|401000|Fournisseurs|||P00149|20260425|Facture services - Transport sur ventes|0.000|11171.512|||20260425||TND
+AC|Achats|135|20260419|626000|Frais postaux et télécom|||P00150|20260419|Télécom Tunisie Telecom|2641.913|0.000|||20260419||TND
+AC|Achats|135|20260419|401000|Fournisseurs|||P00150|20260419|Facture services - Télécom Tunisie Tele|0.000|2641.913|||20260419||TND
+AC|Achats|136|20260411|627000|Services bancaires|||P00151|20260411|Frais bancaires|1930.089|0.000|||20260411||TND
+AC|Achats|136|20260411|401000|Fournisseurs|||P00151|20260411|Facture services - Frais bancaires|0.000|1930.089|||20260411||TND
+AC|Achats|137|20260427|623000|Publicité et marketing|||P00152|20260427|Marketing et publicité|7753.628|0.000|||20260427||TND
+AC|Achats|137|20260427|401000|Fournisseurs|||P00152|20260427|Facture services - Marketing et publici|0.000|7753.628|||20260427||TND
+AC|Achats|138|20260420|615000|Entretien et réparations|||P00153|20260420|Entretien matériel|6562.318|0.000|||20260420||TND
+AC|Achats|138|20260420|401000|Fournisseurs|||P00153|20260420|Facture services - Entretien matériel|0.000|6562.318|||20260420||TND
+BQ|Banque|139|20260427|401000|Fournisseurs|||P00154|20260427|Règlements fournisseurs 04/2026|179807.471|0.000|||20260427||TND
+BQ|Banque|139|20260427|512100|Banque BIAT - compte courant|||P00154|20260427|Sortie banque BIAT 04|0.000|179807.471|||20260427||TND
+BQ|Banque|140|20260429|512100|Banque BIAT - compte courant|||P00155|20260429|Encaissements clients 04/2026|275477.297|0.000|||20260429||TND
+BQ|Banque|140|20260429|411000|Clients|||P00155|20260429|Règlements clients|0.000|275477.297|||20260429||TND
+BQ|Banque|141|20260405|661000|Charges d'intérêts|||P00156|20260405|Intérêts emprunt BIAT 04/2026|10208.333|0.000|||20260405||TND
+BQ|Banque|141|20260405|512100|Banque BIAT - compte courant|||P00156|20260405|Prélèvement BIAT|0.000|10208.333|||20260405||TND
+VE|Ventes|142|20260503|411000|Clients|||P00157|20260503|Facture VEN-0500 - Client A|100391.581|0.000|||20260503||TND
+VE|Ventes|142|20260503|701000|Ventes de produits finis|||P00157|20260503|Vente produit fini - Client A|0.000|84362.673|||20260503||TND
+VE|Ventes|142|20260503|445700|Etat - TVA collectée|||P00157|20260503|TVA 19% sur vente - Client A|0.000|16028.908|||20260503||TND
+VE|Ventes|143|20260504|411000|Clients|||P00158|20260504|Facture VEN-0501 - Client B|93352.475|0.000|||20260504||TND
+VE|Ventes|143|20260504|701000|Ventes de produits finis|||P00158|20260504|Vente produit fini - Client B|0.000|78447.458|||20260504||TND
+VE|Ventes|143|20260504|445700|Etat - TVA collectée|||P00158|20260504|TVA 19% sur vente - Client B|0.000|14905.017|||20260504||TND
+VE|Ventes|144|20260504|411000|Clients|||P00159|20260504|Facture VEN-0502 - Client C|76866.405|0.000|||20260504||TND
+VE|Ventes|144|20260504|701000|Ventes de produits finis|||P00159|20260504|Vente produit fini - Client C|0.000|64593.618|||20260504||TND
+VE|Ventes|144|20260504|445700|Etat - TVA collectée|||P00159|20260504|TVA 19% sur vente - Client C|0.000|12272.787|||20260504||TND
+VE|Ventes|145|20260523|411000|Clients|||P00160|20260523|Facture VEN-0503 - Client D|94026.348|0.000|||20260523||TND
+VE|Ventes|145|20260523|701000|Ventes de produits finis|||P00160|20260523|Vente produit fini - Client D|0.000|79013.738|||20260523||TND
+VE|Ventes|145|20260523|445700|Etat - TVA collectée|||P00160|20260523|TVA 19% sur vente - Client D|0.000|15012.610|||20260523||TND
+VE|Ventes|146|20260514|411000|Clients|||P00161|20260514|Facture VEN-0504 - Client E|46304.159|0.000|||20260514||TND
+VE|Ventes|146|20260514|701000|Ventes de produits finis|||P00161|20260514|Vente produit fini - Client E|0.000|38911.058|||20260514||TND
+VE|Ventes|146|20260514|445700|Etat - TVA collectée|||P00161|20260514|TVA 19% sur vente - Client E|0.000|7393.101|||20260514||TND
+VE|Ventes|147|20260520|411000|Clients|||P00162|20260520|Facture VEN-0505 - Client F|54429.809|0.000|||20260520||TND
+VE|Ventes|147|20260520|701000|Ventes de produits finis|||P00162|20260520|Vente produit fini - Client F|0.000|45739.335|||20260520||TND
+VE|Ventes|147|20260520|445700|Etat - TVA collectée|||P00162|20260520|TVA 19% sur vente - Client F|0.000|8690.474|||20260520||TND
+VE|Ventes|148|20260521|411000|Clients|||P00163|20260521|Facture VEN-0506 - Client G|41149.119|0.000|||20260521||TND
+VE|Ventes|148|20260521|701000|Ventes de produits finis|||P00163|20260521|Vente produit fini - Client G|0.000|34579.092|||20260521||TND
+VE|Ventes|148|20260521|445700|Etat - TVA collectée|||P00163|20260521|TVA 19% sur vente - Client G|0.000|6570.027|||20260521||TND
+VE|Ventes|149|20260504|411000|Clients|||P00164|20260504|Facture VEN-0507 - Client H|65558.037|0.000|||20260504||TND
+VE|Ventes|149|20260504|701000|Ventes de produits finis|||P00164|20260504|Vente produit fini - Client H|0.000|55090.787|||20260504||TND
+VE|Ventes|149|20260504|445700|Etat - TVA collectée|||P00164|20260504|TVA 19% sur vente - Client H|0.000|10467.250|||20260504||TND
+VE|Ventes|150|20260520|411000|Clients|||P00165|20260520|Facture VEN-0508 - Client A|74949.099|0.000|||20260520||TND
+VE|Ventes|150|20260520|701000|Ventes de produits finis|||P00165|20260520|Vente produit fini - Client A|0.000|62982.436|||20260520||TND
+VE|Ventes|150|20260520|445700|Etat - TVA collectée|||P00165|20260520|TVA 19% sur vente - Client A|0.000|11966.663|||20260520||TND
+AC|Achats|151|20260510|601000|Achats matières premières|||P00166|20260510|Achat MP - Fournisseur A|23188.597|0.000|||20260510||TND
+AC|Achats|151|20260510|445000|Etat - TVA déductible|||P00166|20260510|TVA déductible 19% - Fournisseur A|4405.833|0.000|||20260510||TND
+AC|Achats|151|20260510|401000|Fournisseurs|||P00166|20260510|Facture FRN-0500 - Fournisseur A|0.000|27594.430|||20260510||TND
+AC|Achats|152|20260524|601000|Achats matières premières|||P00167|20260524|Achat MP - Fournisseur B|25305.250|0.000|||20260524||TND
+AC|Achats|152|20260524|445000|Etat - TVA déductible|||P00167|20260524|TVA déductible 19% - Fournisseur B|4807.998|0.000|||20260524||TND
+AC|Achats|152|20260524|401000|Fournisseurs|||P00167|20260524|Facture FRN-0501 - Fournisseur B|0.000|30113.248|||20260524||TND
+AC|Achats|153|20260510|601000|Achats matières premières|||P00168|20260510|Achat MP - Fournisseur C|26876.536|0.000|||20260510||TND
+AC|Achats|153|20260510|445000|Etat - TVA déductible|||P00168|20260510|TVA déductible 19% - Fournisseur C|5106.542|0.000|||20260510||TND
+AC|Achats|153|20260510|401000|Fournisseurs|||P00168|20260510|Facture FRN-0502 - Fournisseur C|0.000|31983.078|||20260510||TND
+AC|Achats|154|20260523|601000|Achats matières premières|||P00169|20260523|Achat MP - Fournisseur D|31684.919|0.000|||20260523||TND
+AC|Achats|154|20260523|445000|Etat - TVA déductible|||P00169|20260523|TVA déductible 19% - Fournisseur D|6020.135|0.000|||20260523||TND
+AC|Achats|154|20260523|401000|Fournisseurs|||P00169|20260523|Facture FRN-0503 - Fournisseur D|0.000|37705.054|||20260523||TND
+AC|Achats|155|20260516|601000|Achats matières premières|||P00170|20260516|Achat MP - Fournisseur E|25343.633|0.000|||20260516||TND
+AC|Achats|155|20260516|445000|Etat - TVA déductible|||P00170|20260516|TVA déductible 19% - Fournisseur E|4815.290|0.000|||20260516||TND
+AC|Achats|155|20260516|401000|Fournisseurs|||P00170|20260516|Facture FRN-0504 - Fournisseur E|0.000|30158.923|||20260516||TND
+AC|Achats|156|20260526|601000|Achats matières premières|||P00171|20260526|Achat MP - Fournisseur F|37273.506|0.000|||20260526||TND
+AC|Achats|156|20260526|445000|Etat - TVA déductible|||P00171|20260526|TVA déductible 19% - Fournisseur F|7081.966|0.000|||20260526||TND
+AC|Achats|156|20260526|401000|Fournisseurs|||P00171|20260526|Facture FRN-0505 - Fournisseur F|0.000|44355.472|||20260526||TND
+AC|Achats|157|20260502|601000|Achats matières premières|||P00172|20260502|Achat MP - Fournisseur A|28079.998|0.000|||20260502||TND
+AC|Achats|157|20260502|445000|Etat - TVA déductible|||P00172|20260502|TVA déductible 19% - Fournisseur A|5335.200|0.000|||20260502||TND
+AC|Achats|157|20260502|401000|Fournisseurs|||P00172|20260502|Facture FRN-0506 - Fournisseur A|0.000|33415.198|||20260502||TND
+AC|Achats|158|20260520|601000|Achats matières premières|||P00173|20260520|Achat MP - Fournisseur B|38435.809|0.000|||20260520||TND
+AC|Achats|158|20260520|445000|Etat - TVA déductible|||P00173|20260520|TVA déductible 19% - Fournisseur B|7302.804|0.000|||20260520||TND
+AC|Achats|158|20260520|401000|Fournisseurs|||P00173|20260520|Facture FRN-0507 - Fournisseur B|0.000|45738.613|||20260520||TND
+PA|Paie|159|20260527|641000|Salaires et appointements|||P00174|20260527|Salaires bruts 05/2026|86199.248|0.000|||20260527||TND
+PA|Paie|159|20260527|645000|Charges sociales (patronales CNSS)|||P00174|20260527|Charges patronales CNSS 05/2026|14222.876|0.000|||20260527||TND
+PA|Paie|159|20260527|421000|Personnel - Rémunérations dues|||P00174|20260527|Net à payer personnel|0.000|67666.410|||20260527||TND
+PA|Paie|159|20260527|431000|Sécurité sociale (CNSS)|||P00174|20260527|CNSS à payer|0.000|32755.714|||20260527||TND
+AC|Achats|160|20260512|606100|Fournitures non stockables (électricité)|||P00175|20260512|Electricité STEG|14609.140|0.000|||20260512||TND
+AC|Achats|160|20260512|401000|Fournisseurs|||P00175|20260512|Facture services - Electricité STEG|0.000|14609.140|||20260512||TND
+AC|Achats|161|20260526|606200|Fournitures (eau)|||P00176|20260526|Eau SONEDE|3049.728|0.000|||20260526||TND
+AC|Achats|161|20260526|401000|Fournisseurs|||P00176|20260526|Facture services - Eau SONEDE|0.000|3049.728|||20260526||TND
+AC|Achats|162|20260521|606300|Combustibles (gasoil)|||P00177|20260521|Gasoil flotte transport|23675.802|0.000|||20260521||TND
+AC|Achats|162|20260521|401000|Fournisseurs|||P00177|20260521|Facture services - Gasoil flotte transp|0.000|23675.802|||20260521||TND
+AC|Achats|163|20260517|613000|Locations|||P00178|20260517|Loyer locaux industriels|17530.298|0.000|||20260517||TND
+AC|Achats|163|20260517|401000|Fournisseurs|||P00178|20260517|Facture services - Loyer locaux industr|0.000|17530.298|||20260517||TND
+AC|Achats|164|20260515|616000|Primes d'assurance|||P00179|20260515|Assurances|6419.640|0.000|||20260515||TND
+AC|Achats|164|20260515|401000|Fournisseurs|||P00179|20260515|Facture services - Assurances|0.000|6419.640|||20260515||TND
+AC|Achats|165|20260527|624000|Transport sur ventes|||P00180|20260527|Transport sur ventes|12488.496|0.000|||20260527||TND
+AC|Achats|165|20260527|401000|Fournisseurs|||P00180|20260527|Facture services - Transport sur ventes|0.000|12488.496|||20260527||TND
+AC|Achats|166|20260526|626000|Frais postaux et télécom|||P00181|20260526|Télécom Tunisie Telecom|2524.381|0.000|||20260526||TND
+AC|Achats|166|20260526|401000|Fournisseurs|||P00181|20260526|Facture services - Télécom Tunisie Tele|0.000|2524.381|||20260526||TND
+AC|Achats|167|20260527|627000|Services bancaires|||P00182|20260527|Frais bancaires|1823.764|0.000|||20260527||TND
+AC|Achats|167|20260527|401000|Fournisseurs|||P00182|20260527|Facture services - Frais bancaires|0.000|1823.764|||20260527||TND
+AC|Achats|168|20260513|623000|Publicité et marketing|||P00183|20260513|Marketing et publicité|9246.181|0.000|||20260513||TND
+AC|Achats|168|20260513|401000|Fournisseurs|||P00183|20260513|Facture services - Marketing et publici|0.000|9246.181|||20260513||TND
+AC|Achats|169|20260514|615000|Entretien et réparations|||P00184|20260514|Entretien matériel|6860.831|0.000|||20260514||TND
+AC|Achats|169|20260514|401000|Fournisseurs|||P00184|20260514|Facture services - Entretien matériel|0.000|6860.831|||20260514||TND
+BQ|Banque|170|20260527|401000|Fournisseurs|||P00185|20260527|Règlements fournisseurs 05/2026|180037.625|0.000|||20260527||TND
+BQ|Banque|170|20260527|512100|Banque BIAT - compte courant|||P00185|20260527|Sortie banque BIAT 05|0.000|180037.625|||20260527||TND
+BQ|Banque|171|20260529|512100|Banque BIAT - compte courant|||P00186|20260529|Encaissements clients 05/2026|289446.579|0.000|||20260529||TND
+BQ|Banque|171|20260529|411000|Clients|||P00186|20260529|Règlements clients|0.000|289446.579|||20260529||TND
+BQ|Banque|172|20260505|661000|Charges d'intérêts|||P00187|20260505|Intérêts emprunt BIAT 05/2026|10208.333|0.000|||20260505||TND
+BQ|Banque|172|20260505|512100|Banque BIAT - compte courant|||P00187|20260505|Prélèvement BIAT|0.000|10208.333|||20260505||TND
+VE|Ventes|173|20260621|411000|Clients|||P00188|20260621|Facture VEN-0600 - Client A|49190.355|0.000|||20260621||TND
+VE|Ventes|173|20260621|701000|Ventes de produits finis|||P00188|20260621|Vente produit fini - Client A|0.000|41336.433|||20260621||TND
+VE|Ventes|173|20260621|445700|Etat - TVA collectée|||P00188|20260621|TVA 19% sur vente - Client A|0.000|7853.922|||20260621||TND
+VE|Ventes|174|20260612|411000|Clients|||P00189|20260612|Facture VEN-0601 - Client B|48763.621|0.000|||20260612||TND
+VE|Ventes|174|20260612|701000|Ventes de produits finis|||P00189|20260612|Vente produit fini - Client B|0.000|40977.833|||20260612||TND
+VE|Ventes|174|20260612|445700|Etat - TVA collectée|||P00189|20260612|TVA 19% sur vente - Client B|0.000|7785.788|||20260612||TND
+VE|Ventes|175|20260622|411000|Clients|||P00190|20260622|Facture VEN-0602 - Client C|88165.165|0.000|||20260622||TND
+VE|Ventes|175|20260622|701000|Ventes de produits finis|||P00190|20260622|Vente produit fini - Client C|0.000|74088.374|||20260622||TND
+VE|Ventes|175|20260622|445700|Etat - TVA collectée|||P00190|20260622|TVA 19% sur vente - Client C|0.000|14076.791|||20260622||TND
+VE|Ventes|176|20260618|411000|Clients|||P00191|20260618|Facture VEN-0603 - Client D|66053.923|0.000|||20260618||TND
+VE|Ventes|176|20260618|701000|Ventes de produits finis|||P00191|20260618|Vente produit fini - Client D|0.000|55507.498|||20260618||TND
+VE|Ventes|176|20260618|445700|Etat - TVA collectée|||P00191|20260618|TVA 19% sur vente - Client D|0.000|10546.425|||20260618||TND
+VE|Ventes|177|20260603|411000|Clients|||P00192|20260603|Facture VEN-0604 - Client E|42009.821|0.000|||20260603||TND
+VE|Ventes|177|20260603|701000|Ventes de produits finis|||P00192|20260603|Vente produit fini - Client E|0.000|35302.371|||20260603||TND
+VE|Ventes|177|20260603|445700|Etat - TVA collectée|||P00192|20260603|TVA 19% sur vente - Client E|0.000|6707.450|||20260603||TND
+VE|Ventes|178|20260615|411000|Clients|||P00193|20260615|Facture VEN-0605 - Client F|86735.218|0.000|||20260615||TND
+VE|Ventes|178|20260615|701000|Ventes de produits finis|||P00193|20260615|Vente produit fini - Client F|0.000|72886.738|||20260615||TND
+VE|Ventes|178|20260615|445700|Etat - TVA collectée|||P00193|20260615|TVA 19% sur vente - Client F|0.000|13848.480|||20260615||TND
+VE|Ventes|179|20260603|411000|Clients|||P00194|20260603|Facture VEN-0606 - Client G|36624.155|0.000|||20260603||TND
+VE|Ventes|179|20260603|701000|Ventes de produits finis|||P00194|20260603|Vente produit fini - Client G|0.000|30776.601|||20260603||TND
+VE|Ventes|179|20260603|445700|Etat - TVA collectée|||P00194|20260603|TVA 19% sur vente - Client G|0.000|5847.554|||20260603||TND
+VE|Ventes|180|20260626|411000|Clients|||P00195|20260626|Facture VEN-0607 - Client H|44347.352|0.000|||20260626||TND
+VE|Ventes|180|20260626|701000|Ventes de produits finis|||P00195|20260626|Vente produit fini - Client H|0.000|37266.682|||20260626||TND
+VE|Ventes|180|20260626|445700|Etat - TVA collectée|||P00195|20260626|TVA 19% sur vente - Client H|0.000|7080.670|||20260626||TND
+VE|Ventes|181|20260610|411000|Clients|||P00196|20260610|Facture VEN-0608 - Client A|46214.061|0.000|||20260610||TND
+VE|Ventes|181|20260610|701000|Ventes de produits finis|||P00196|20260610|Vente produit fini - Client A|0.000|38835.345|||20260610||TND
+VE|Ventes|181|20260610|445700|Etat - TVA collectée|||P00196|20260610|TVA 19% sur vente - Client A|0.000|7378.716|||20260610||TND
+VE|Ventes|182|20260616|411000|Clients|||P00197|20260616|Facture VEN-0609 - Client B|69885.882|0.000|||20260616||TND
+VE|Ventes|182|20260616|701000|Ventes de produits finis|||P00197|20260616|Vente produit fini - Client B|0.000|58727.632|||20260616||TND
+VE|Ventes|182|20260616|445700|Etat - TVA collectée|||P00197|20260616|TVA 19% sur vente - Client B|0.000|11158.250|||20260616||TND
+AC|Achats|183|20260619|601000|Achats matières premières|||P00198|20260619|Achat MP - Fournisseur A|17695.383|0.000|||20260619||TND
+AC|Achats|183|20260619|445000|Etat - TVA déductible|||P00198|20260619|TVA déductible 19% - Fournisseur A|3362.123|0.000|||20260619||TND
+AC|Achats|183|20260619|401000|Fournisseurs|||P00198|20260619|Facture FRN-0600 - Fournisseur A|0.000|21057.506|||20260619||TND
+AC|Achats|184|20260604|601000|Achats matières premières|||P00199|20260604|Achat MP - Fournisseur B|34088.794|0.000|||20260604||TND
+AC|Achats|184|20260604|445000|Etat - TVA déductible|||P00199|20260604|TVA déductible 19% - Fournisseur B|6476.871|0.000|||20260604||TND
+AC|Achats|184|20260604|401000|Fournisseurs|||P00199|20260604|Facture FRN-0601 - Fournisseur B|0.000|40565.665|||20260604||TND
+AC|Achats|185|20260624|601000|Achats matières premières|||P00200|20260624|Achat MP - Fournisseur C|33368.086|0.000|||20260624||TND
+AC|Achats|185|20260624|445000|Etat - TVA déductible|||P00200|20260624|TVA déductible 19% - Fournisseur C|6339.936|0.000|||20260624||TND
+AC|Achats|185|20260624|401000|Fournisseurs|||P00200|20260624|Facture FRN-0602 - Fournisseur C|0.000|39708.022|||20260624||TND
+AC|Achats|186|20260619|601000|Achats matières premières|||P00201|20260619|Achat MP - Fournisseur D|18157.339|0.000|||20260619||TND
+AC|Achats|186|20260619|445000|Etat - TVA déductible|||P00201|20260619|TVA déductible 19% - Fournisseur D|3449.894|0.000|||20260619||TND
+AC|Achats|186|20260619|401000|Fournisseurs|||P00201|20260619|Facture FRN-0603 - Fournisseur D|0.000|21607.233|||20260619||TND
+AC|Achats|187|20260613|601000|Achats matières premières|||P00202|20260613|Achat MP - Fournisseur E|27734.925|0.000|||20260613||TND
+AC|Achats|187|20260613|445000|Etat - TVA déductible|||P00202|20260613|TVA déductible 19% - Fournisseur E|5269.636|0.000|||20260613||TND
+AC|Achats|187|20260613|401000|Fournisseurs|||P00202|20260613|Facture FRN-0604 - Fournisseur E|0.000|33004.561|||20260613||TND
+AC|Achats|188|20260606|601000|Achats matières premières|||P00203|20260606|Achat MP - Fournisseur F|25058.318|0.000|||20260606||TND
+AC|Achats|188|20260606|445000|Etat - TVA déductible|||P00203|20260606|TVA déductible 19% - Fournisseur F|4761.080|0.000|||20260606||TND
+AC|Achats|188|20260606|401000|Fournisseurs|||P00203|20260606|Facture FRN-0605 - Fournisseur F|0.000|29819.398|||20260606||TND
+AC|Achats|189|20260603|601000|Achats matières premières|||P00204|20260603|Achat MP - Fournisseur A|22928.422|0.000|||20260603||TND
+AC|Achats|189|20260603|445000|Etat - TVA déductible|||P00204|20260603|TVA déductible 19% - Fournisseur A|4356.400|0.000|||20260603||TND
+AC|Achats|189|20260603|401000|Fournisseurs|||P00204|20260603|Facture FRN-0606 - Fournisseur A|0.000|27284.822|||20260603||TND
+AC|Achats|190|20260627|601000|Achats matières premières|||P00205|20260627|Achat MP - Fournisseur B|34564.540|0.000|||20260627||TND
+AC|Achats|190|20260627|445000|Etat - TVA déductible|||P00205|20260627|TVA déductible 19% - Fournisseur B|6567.263|0.000|||20260627||TND
+AC|Achats|190|20260627|401000|Fournisseurs|||P00205|20260627|Facture FRN-0607 - Fournisseur B|0.000|41131.803|||20260627||TND
+AC|Achats|191|20260603|601000|Achats matières premières|||P00206|20260603|Achat MP - Fournisseur C|33280.388|0.000|||20260603||TND
+AC|Achats|191|20260603|445000|Etat - TVA déductible|||P00206|20260603|TVA déductible 19% - Fournisseur C|6323.274|0.000|||20260603||TND
+AC|Achats|191|20260603|401000|Fournisseurs|||P00206|20260603|Facture FRN-0608 - Fournisseur C|0.000|39603.662|||20260603||TND
+PA|Paie|192|20260627|641000|Salaires et appointements|||P00207|20260627|Salaires bruts 06/2026|83828.523|0.000|||20260627||TND
+PA|Paie|192|20260627|645000|Charges sociales (patronales CNSS)|||P00207|20260627|Charges patronales CNSS 06/2026|13831.706|0.000|||20260627||TND
+PA|Paie|192|20260627|421000|Personnel - Rémunérations dues|||P00207|20260627|Net à payer personnel|0.000|65805.391|||20260627||TND
+PA|Paie|192|20260627|431000|Sécurité sociale (CNSS)|||P00207|20260627|CNSS à payer|0.000|31854.839|||20260627||TND
+AC|Achats|193|20260616|606100|Fournitures non stockables (électricité)|||P00208|20260616|Electricité STEG|15027.993|0.000|||20260616||TND
+AC|Achats|193|20260616|401000|Fournisseurs|||P00208|20260616|Facture services - Electricité STEG|0.000|15027.993|||20260616||TND
+AC|Achats|194|20260613|606200|Fournitures (eau)|||P00209|20260613|Eau SONEDE|3106.354|0.000|||20260613||TND
+AC|Achats|194|20260613|401000|Fournisseurs|||P00209|20260613|Facture services - Eau SONEDE|0.000|3106.354|||20260613||TND
+AC|Achats|195|20260627|606300|Combustibles (gasoil)|||P00210|20260627|Gasoil flotte transport|23690.193|0.000|||20260627||TND
+AC|Achats|195|20260627|401000|Fournisseurs|||P00210|20260627|Facture services - Gasoil flotte transp|0.000|23690.193|||20260627||TND
+AC|Achats|196|20260623|613000|Locations|||P00211|20260623|Loyer locaux industriels|19705.813|0.000|||20260623||TND
+AC|Achats|196|20260623|401000|Fournisseurs|||P00211|20260623|Facture services - Loyer locaux industr|0.000|19705.813|||20260623||TND
+AC|Achats|197|20260614|616000|Primes d'assurance|||P00212|20260614|Assurances|7053.493|0.000|||20260614||TND
+AC|Achats|197|20260614|401000|Fournisseurs|||P00212|20260614|Facture services - Assurances|0.000|7053.493|||20260614||TND
+AC|Achats|198|20260617|624000|Transport sur ventes|||P00213|20260617|Transport sur ventes|12875.054|0.000|||20260617||TND
+AC|Achats|198|20260617|401000|Fournisseurs|||P00213|20260617|Facture services - Transport sur ventes|0.000|12875.054|||20260617||TND
+AC|Achats|199|20260615|626000|Frais postaux et télécom|||P00214|20260615|Télécom Tunisie Telecom|3013.593|0.000|||20260615||TND
+AC|Achats|199|20260615|401000|Fournisseurs|||P00214|20260615|Facture services - Télécom Tunisie Tele|0.000|3013.593|||20260615||TND
+AC|Achats|200|20260610|627000|Services bancaires|||P00215|20260610|Frais bancaires|1778.157|0.000|||20260610||TND
+AC|Achats|200|20260610|401000|Fournisseurs|||P00215|20260610|Facture services - Frais bancaires|0.000|1778.157|||20260610||TND
+AC|Achats|201|20260620|623000|Publicité et marketing|||P00216|20260620|Marketing et publicité|8980.057|0.000|||20260620||TND
+AC|Achats|201|20260620|401000|Fournisseurs|||P00216|20260620|Facture services - Marketing et publici|0.000|8980.057|||20260620||TND
+AC|Achats|202|20260623|615000|Entretien et réparations|||P00217|20260623|Entretien matériel|7635.219|0.000|||20260623||TND
+AC|Achats|202|20260623|401000|Fournisseurs|||P00217|20260623|Facture services - Entretien matériel|0.000|7635.219|||20260623||TND
+BQ|Banque|203|20260627|401000|Fournisseurs|||P00218|20260627|Règlements fournisseurs 06/2026|183199.900|0.000|||20260627||TND
+BQ|Banque|203|20260627|512100|Banque BIAT - compte courant|||P00218|20260627|Sortie banque BIAT 06|0.000|183199.900|||20260627||TND
+BQ|Banque|204|20260629|512100|Banque BIAT - compte courant|||P00219|20260629|Encaissements clients 06/2026|303408.312|0.000|||20260629||TND
+BQ|Banque|204|20260629|411000|Clients|||P00219|20260629|Règlements clients|0.000|303408.312|||20260629||TND
+BQ|Banque|205|20260605|661000|Charges d'intérêts|||P00220|20260605|Intérêts emprunt BIAT 06/2026|10208.333|0.000|||20260605||TND
+BQ|Banque|205|20260605|512100|Banque BIAT - compte courant|||P00220|20260605|Prélèvement BIAT|0.000|10208.333|||20260605||TND
+OD|Opérations diverses|206|20260630|681000|Dotations aux amortissements|||P00221|20260630|Dotation amortissements Q2 2026|92500.000|0.000|||20260630||TND
+OD|Opérations diverses|206|20260630|281500|Amortissements matériel industriel|||P00221|20260630|Amortissement matériel industriel Q2|0.000|60125.000|||20260630||TND
+OD|Opérations diverses|206|20260630|281300|Amortissements constructions|||P00221|20260630|Amortissement constructions Q2|0.000|32375.000|||20260630||TND
+VE|Ventes|207|20260714|411000|Clients|||P00222|20260714|Facture VEN-0700 - Client A|88988.439|0.000|||20260714||TND
+VE|Ventes|207|20260714|701000|Ventes de produits finis|||P00222|20260714|Vente produit fini - Client A|0.000|74780.201|||20260714||TND
+VE|Ventes|207|20260714|445700|Etat - TVA collectée|||P00222|20260714|TVA 19% sur vente - Client A|0.000|14208.238|||20260714||TND
+VE|Ventes|208|20260717|411000|Clients|||P00223|20260717|Facture VEN-0701 - Client B|49713.860|0.000|||20260717||TND
+VE|Ventes|208|20260717|701000|Ventes de produits finis|||P00223|20260717|Vente produit fini - Client B|0.000|41776.353|||20260717||TND
+VE|Ventes|208|20260717|445700|Etat - TVA collectée|||P00223|20260717|TVA 19% sur vente - Client B|0.000|7937.507|||20260717||TND
+VE|Ventes|209|20260716|411000|Clients|||P00224|20260716|Facture VEN-0702 - Client C|57404.243|0.000|||20260716||TND
+VE|Ventes|209|20260716|701000|Ventes de produits finis|||P00224|20260716|Vente produit fini - Client C|0.000|48238.860|||20260716||TND
+VE|Ventes|209|20260716|445700|Etat - TVA collectée|||P00224|20260716|TVA 19% sur vente - Client C|0.000|9165.383|||20260716||TND
+VE|Ventes|210|20260727|411000|Clients|||P00225|20260727|Facture VEN-0703 - Client D|88937.437|0.000|||20260727||TND
+VE|Ventes|210|20260727|701000|Ventes de produits finis|||P00225|20260727|Vente produit fini - Client D|0.000|74737.342|||20260727||TND
+VE|Ventes|210|20260727|445700|Etat - TVA collectée|||P00225|20260727|TVA 19% sur vente - Client D|0.000|14200.095|||20260727||TND
+VE|Ventes|211|20260709|411000|Clients|||P00226|20260709|Facture VEN-0704 - Client E|37698.803|0.000|||20260709||TND
+VE|Ventes|211|20260709|701000|Ventes de produits finis|||P00226|20260709|Vente produit fini - Client E|0.000|31679.666|||20260709||TND
+VE|Ventes|211|20260709|445700|Etat - TVA collectée|||P00226|20260709|TVA 19% sur vente - Client E|0.000|6019.137|||20260709||TND
+VE|Ventes|212|20260708|411000|Clients|||P00227|20260708|Facture VEN-0705 - Client F|60354.527|0.000|||20260708||TND
+VE|Ventes|212|20260708|701000|Ventes de produits finis|||P00227|20260708|Vente produit fini - Client F|0.000|50718.090|||20260708||TND
+VE|Ventes|212|20260708|445700|Etat - TVA collectée|||P00227|20260708|TVA 19% sur vente - Client F|0.000|9636.437|||20260708||TND
+VE|Ventes|213|20260710|411000|Clients|||P00228|20260710|Facture VEN-0706 - Client G|88516.114|0.000|||20260710||TND
+VE|Ventes|213|20260710|701000|Ventes de produits finis|||P00228|20260710|Vente produit fini - Client G|0.000|74383.289|||20260710||TND
+VE|Ventes|213|20260710|445700|Etat - TVA collectée|||P00228|20260710|TVA 19% sur vente - Client G|0.000|14132.825|||20260710||TND
+VE|Ventes|214|20260726|411000|Clients|||P00229|20260726|Facture VEN-0707 - Client H|53140.691|0.000|||20260726||TND
+VE|Ventes|214|20260726|701000|Ventes de produits finis|||P00229|20260726|Vente produit fini - Client H|0.000|44656.043|||20260726||TND
+VE|Ventes|214|20260726|445700|Etat - TVA collectée|||P00229|20260726|TVA 19% sur vente - Client H|0.000|8484.648|||20260726||TND
+AC|Achats|215|20260714|601000|Achats matières premières|||P00230|20260714|Achat MP - Fournisseur A|28801.785|0.000|||20260714||TND
+AC|Achats|215|20260714|445000|Etat - TVA déductible|||P00230|20260714|TVA déductible 19% - Fournisseur A|5472.339|0.000|||20260714||TND
+AC|Achats|215|20260714|401000|Fournisseurs|||P00230|20260714|Facture FRN-0700 - Fournisseur A|0.000|34274.124|||20260714||TND
+AC|Achats|216|20260719|601000|Achats matières premières|||P00231|20260719|Achat MP - Fournisseur B|22827.674|0.000|||20260719||TND
+AC|Achats|216|20260719|445000|Etat - TVA déductible|||P00231|20260719|TVA déductible 19% - Fournisseur B|4337.258|0.000|||20260719||TND
+AC|Achats|216|20260719|401000|Fournisseurs|||P00231|20260719|Facture FRN-0701 - Fournisseur B|0.000|27164.932|||20260719||TND
+AC|Achats|217|20260702|601000|Achats matières premières|||P00232|20260702|Achat MP - Fournisseur C|19126.815|0.000|||20260702||TND
+AC|Achats|217|20260702|445000|Etat - TVA déductible|||P00232|20260702|TVA déductible 19% - Fournisseur C|3634.095|0.000|||20260702||TND
+AC|Achats|217|20260702|401000|Fournisseurs|||P00232|20260702|Facture FRN-0702 - Fournisseur C|0.000|22760.910|||20260702||TND
+AC|Achats|218|20260710|601000|Achats matières premières|||P00233|20260710|Achat MP - Fournisseur D|20211.069|0.000|||20260710||TND
+AC|Achats|218|20260710|445000|Etat - TVA déductible|||P00233|20260710|TVA déductible 19% - Fournisseur D|3840.103|0.000|||20260710||TND
+AC|Achats|218|20260710|401000|Fournisseurs|||P00233|20260710|Facture FRN-0703 - Fournisseur D|0.000|24051.172|||20260710||TND
+AC|Achats|219|20260710|601000|Achats matières premières|||P00234|20260710|Achat MP - Fournisseur E|17804.905|0.000|||20260710||TND
+AC|Achats|219|20260710|445000|Etat - TVA déductible|||P00234|20260710|TVA déductible 19% - Fournisseur E|3382.932|0.000|||20260710||TND
+AC|Achats|219|20260710|401000|Fournisseurs|||P00234|20260710|Facture FRN-0704 - Fournisseur E|0.000|21187.837|||20260710||TND
+AC|Achats|220|20260721|601000|Achats matières premières|||P00235|20260721|Achat MP - Fournisseur F|24601.102|0.000|||20260721||TND
+AC|Achats|220|20260721|445000|Etat - TVA déductible|||P00235|20260721|TVA déductible 19% - Fournisseur F|4674.209|0.000|||20260721||TND
+AC|Achats|220|20260721|401000|Fournisseurs|||P00235|20260721|Facture FRN-0705 - Fournisseur F|0.000|29275.311|||20260721||TND
+AC|Achats|221|20260725|601000|Achats matières premières|||P00236|20260725|Achat MP - Fournisseur A|30635.168|0.000|||20260725||TND
+AC|Achats|221|20260725|445000|Etat - TVA déductible|||P00236|20260725|TVA déductible 19% - Fournisseur A|5820.682|0.000|||20260725||TND
+AC|Achats|221|20260725|401000|Fournisseurs|||P00236|20260725|Facture FRN-0706 - Fournisseur A|0.000|36455.850|||20260725||TND
+AC|Achats|222|20260715|601000|Achats matières premières|||P00237|20260715|Achat MP - Fournisseur B|27544.616|0.000|||20260715||TND
+AC|Achats|222|20260715|445000|Etat - TVA déductible|||P00237|20260715|TVA déductible 19% - Fournisseur B|5233.477|0.000|||20260715||TND
+AC|Achats|222|20260715|401000|Fournisseurs|||P00237|20260715|Facture FRN-0707 - Fournisseur B|0.000|32778.093|||20260715||TND
+AC|Achats|223|20260718|601000|Achats matières premières|||P00238|20260718|Achat MP - Fournisseur C|19132.029|0.000|||20260718||TND
+AC|Achats|223|20260718|445000|Etat - TVA déductible|||P00238|20260718|TVA déductible 19% - Fournisseur C|3635.086|0.000|||20260718||TND
+AC|Achats|223|20260718|401000|Fournisseurs|||P00238|20260718|Facture FRN-0708 - Fournisseur C|0.000|22767.115|||20260718||TND
+AC|Achats|224|20260720|601000|Achats matières premières|||P00239|20260720|Achat MP - Fournisseur D|20408.468|0.000|||20260720||TND
+AC|Achats|224|20260720|445000|Etat - TVA déductible|||P00239|20260720|TVA déductible 19% - Fournisseur D|3877.609|0.000|||20260720||TND
+AC|Achats|224|20260720|401000|Fournisseurs|||P00239|20260720|Facture FRN-0709 - Fournisseur D|0.000|24286.077|||20260720||TND
+PA|Paie|225|20260727|641000|Salaires et appointements|||P00240|20260727|Salaires bruts 07/2026|84207.139|0.000|||20260727||TND
+PA|Paie|225|20260727|645000|Charges sociales (patronales CNSS)|||P00240|20260727|Charges patronales CNSS 07/2026|13894.178|0.000|||20260727||TND
+PA|Paie|225|20260727|421000|Personnel - Rémunérations dues|||P00240|20260727|Net à payer personnel|0.000|66102.604|||20260727||TND
+PA|Paie|225|20260727|431000|Sécurité sociale (CNSS)|||P00240|20260727|CNSS à payer|0.000|31998.713|||20260727||TND
+AC|Achats|226|20260711|606100|Fournitures non stockables (électricité)|||P00241|20260711|Electricité STEG|15105.477|0.000|||20260711||TND
+AC|Achats|226|20260711|401000|Fournisseurs|||P00241|20260711|Facture services - Electricité STEG|0.000|15105.477|||20260711||TND
+AC|Achats|227|20260710|606200|Fournitures (eau)|||P00242|20260710|Eau SONEDE|3212.749|0.000|||20260710||TND
+AC|Achats|227|20260710|401000|Fournisseurs|||P00242|20260710|Facture services - Eau SONEDE|0.000|3212.749|||20260710||TND
+AC|Achats|228|20260727|606300|Combustibles (gasoil)|||P00243|20260727|Gasoil flotte transport|22822.171|0.000|||20260727||TND
+AC|Achats|228|20260727|401000|Fournisseurs|||P00243|20260727|Facture services - Gasoil flotte transp|0.000|22822.171|||20260727||TND
+AC|Achats|229|20260716|613000|Locations|||P00244|20260716|Loyer locaux industriels|17511.197|0.000|||20260716||TND
+AC|Achats|229|20260716|401000|Fournisseurs|||P00244|20260716|Facture services - Loyer locaux industr|0.000|17511.197|||20260716||TND
+AC|Achats|230|20260712|616000|Primes d'assurance|||P00245|20260712|Assurances|7083.537|0.000|||20260712||TND
+AC|Achats|230|20260712|401000|Fournisseurs|||P00245|20260712|Facture services - Assurances|0.000|7083.537|||20260712||TND
+AC|Achats|231|20260720|624000|Transport sur ventes|||P00246|20260720|Transport sur ventes|12295.573|0.000|||20260720||TND
+AC|Achats|231|20260720|401000|Fournisseurs|||P00246|20260720|Facture services - Transport sur ventes|0.000|12295.573|||20260720||TND
+AC|Achats|232|20260713|626000|Frais postaux et télécom|||P00247|20260713|Télécom Tunisie Telecom|2923.062|0.000|||20260713||TND
+AC|Achats|232|20260713|401000|Fournisseurs|||P00247|20260713|Facture services - Télécom Tunisie Tele|0.000|2923.062|||20260713||TND
+AC|Achats|233|20260719|627000|Services bancaires|||P00248|20260719|Frais bancaires|1902.707|0.000|||20260719||TND
+AC|Achats|233|20260719|401000|Fournisseurs|||P00248|20260719|Facture services - Frais bancaires|0.000|1902.707|||20260719||TND
+AC|Achats|234|20260723|623000|Publicité et marketing|||P00249|20260723|Marketing et publicité|6563.609|0.000|||20260723||TND
+AC|Achats|234|20260723|401000|Fournisseurs|||P00249|20260723|Facture services - Marketing et publici|0.000|6563.609|||20260723||TND
+AC|Achats|235|20260719|615000|Entretien et réparations|||P00250|20260719|Entretien matériel|7278.354|0.000|||20260719||TND
+AC|Achats|235|20260719|401000|Fournisseurs|||P00250|20260719|Facture services - Entretien matériel|0.000|7278.354|||20260719||TND
+BQ|Banque|236|20260727|401000|Fournisseurs|||P00251|20260727|Règlements fournisseurs 07/2026|194990.042|0.000|||20260727||TND
+BQ|Banque|236|20260727|512100|Banque BIAT - compte courant|||P00251|20260727|Sortie banque BIAT 07|0.000|194990.042|||20260727||TND
+BQ|Banque|237|20260729|512100|Banque BIAT - compte courant|||P00252|20260729|Encaissements clients 07/2026|193431.213|0.000|||20260729||TND
+BQ|Banque|237|20260729|411000|Clients|||P00252|20260729|Règlements clients|0.000|193431.213|||20260729||TND
+BQ|Banque|238|20260705|661000|Charges d'intérêts|||P00253|20260705|Intérêts emprunt BIAT 07/2026|10208.333|0.000|||20260705||TND
+BQ|Banque|238|20260705|512100|Banque BIAT - compte courant|||P00253|20260705|Prélèvement BIAT|0.000|10208.333|||20260705||TND
+VE|Ventes|239|20260821|411000|Clients|||P00254|20260821|Facture VEN-0800 - Client A|56432.623|0.000|||20260821||TND
+VE|Ventes|239|20260821|701000|Ventes de produits finis|||P00254|20260821|Vente produit fini - Client A|0.000|47422.372|||20260821||TND
+VE|Ventes|239|20260821|445700|Etat - TVA collectée|||P00254|20260821|TVA 19% sur vente - Client A|0.000|9010.251|||20260821||TND
+VE|Ventes|240|20260814|411000|Clients|||P00255|20260814|Facture VEN-0801 - Client B|55410.842|0.000|||20260814||TND
+VE|Ventes|240|20260814|701000|Ventes de produits finis|||P00255|20260814|Vente produit fini - Client B|0.000|46563.733|||20260814||TND
+VE|Ventes|240|20260814|445700|Etat - TVA collectée|||P00255|20260814|TVA 19% sur vente - Client B|0.000|8847.109|||20260814||TND
+VE|Ventes|241|20260802|411000|Clients|||P00256|20260802|Facture VEN-0802 - Client C|43629.976|0.000|||20260802||TND
+VE|Ventes|241|20260802|701000|Ventes de produits finis|||P00256|20260802|Vente produit fini - Client C|0.000|36663.845|||20260802||TND
+VE|Ventes|241|20260802|445700|Etat - TVA collectée|||P00256|20260802|TVA 19% sur vente - Client C|0.000|6966.131|||20260802||TND
+VE|Ventes|242|20260808|411000|Clients|||P00257|20260808|Facture VEN-0803 - Client D|49712.624|0.000|||20260808||TND
+VE|Ventes|242|20260808|701000|Ventes de produits finis|||P00257|20260808|Vente produit fini - Client D|0.000|41775.314|||20260808||TND
+VE|Ventes|242|20260808|445700|Etat - TVA collectée|||P00257|20260808|TVA 19% sur vente - Client D|0.000|7937.310|||20260808||TND
+VE|Ventes|243|20260820|411000|Clients|||P00258|20260820|Facture VEN-0804 - Client E|58245.463|0.000|||20260820||TND
+VE|Ventes|243|20260820|701000|Ventes de produits finis|||P00258|20260820|Vente produit fini - Client E|0.000|48945.767|||20260820||TND
+VE|Ventes|243|20260820|445700|Etat - TVA collectée|||P00258|20260820|TVA 19% sur vente - Client E|0.000|9299.696|||20260820||TND
+VE|Ventes|244|20260812|411000|Clients|||P00259|20260812|Facture VEN-0805 - Client F|51406.899|0.000|||20260812||TND
+VE|Ventes|244|20260812|701000|Ventes de produits finis|||P00259|20260812|Vente produit fini - Client F|0.000|43199.075|||20260812||TND
+VE|Ventes|244|20260812|445700|Etat - TVA collectée|||P00259|20260812|TVA 19% sur vente - Client F|0.000|8207.824|||20260812||TND
+VE|Ventes|245|20260816|411000|Clients|||P00260|20260816|Facture VEN-0806 - Client G|61574.431|0.000|||20260816||TND
+VE|Ventes|245|20260816|701000|Ventes de produits finis|||P00260|20260816|Vente produit fini - Client G|0.000|51743.219|||20260816||TND
+VE|Ventes|245|20260816|445700|Etat - TVA collectée|||P00260|20260816|TVA 19% sur vente - Client G|0.000|9831.212|||20260816||TND
+VE|Ventes|246|20260818|411000|Clients|||P00261|20260818|Facture VEN-0807 - Client H|51802.616|0.000|||20260818||TND
+VE|Ventes|246|20260818|701000|Ventes de produits finis|||P00261|20260818|Vente produit fini - Client H|0.000|43531.610|||20260818||TND
+VE|Ventes|246|20260818|445700|Etat - TVA collectée|||P00261|20260818|TVA 19% sur vente - Client H|0.000|8271.006|||20260818||TND
+VE|Ventes|247|20260827|411000|Clients|||P00262|20260827|Facture VEN-0808 - Client A|64486.758|0.000|||20260827||TND
+VE|Ventes|247|20260827|701000|Ventes de produits finis|||P00262|20260827|Vente produit fini - Client A|0.000|54190.553|||20260827||TND
+VE|Ventes|247|20260827|445700|Etat - TVA collectée|||P00262|20260827|TVA 19% sur vente - Client A|0.000|10296.205|||20260827||TND
+AC|Achats|248|20260811|601000|Achats matières premières|||P00263|20260811|Achat MP - Fournisseur A|42701.171|0.000|||20260811||TND
+AC|Achats|248|20260811|445000|Etat - TVA déductible|||P00263|20260811|TVA déductible 19% - Fournisseur A|8113.222|0.000|||20260811||TND
+AC|Achats|248|20260811|401000|Fournisseurs|||P00263|20260811|Facture FRN-0800 - Fournisseur A|0.000|50814.393|||20260811||TND
+AC|Achats|249|20260822|601000|Achats matières premières|||P00264|20260822|Achat MP - Fournisseur B|45626.210|0.000|||20260822||TND
+AC|Achats|249|20260822|445000|Etat - TVA déductible|||P00264|20260822|TVA déductible 19% - Fournisseur B|8668.980|0.000|||20260822||TND
+AC|Achats|249|20260822|401000|Fournisseurs|||P00264|20260822|Facture FRN-0801 - Fournisseur B|0.000|54295.190|||20260822||TND
+AC|Achats|250|20260804|601000|Achats matières premières|||P00265|20260804|Achat MP - Fournisseur C|51238.053|0.000|||20260804||TND
+AC|Achats|250|20260804|445000|Etat - TVA déductible|||P00265|20260804|TVA déductible 19% - Fournisseur C|9735.230|0.000|||20260804||TND
+AC|Achats|250|20260804|401000|Fournisseurs|||P00265|20260804|Facture FRN-0802 - Fournisseur C|0.000|60973.283|||20260804||TND
+AC|Achats|251|20260826|601000|Achats matières premières|||P00266|20260826|Achat MP - Fournisseur D|34795.120|0.000|||20260826||TND
+AC|Achats|251|20260826|445000|Etat - TVA déductible|||P00266|20260826|TVA déductible 19% - Fournisseur D|6611.073|0.000|||20260826||TND
+AC|Achats|251|20260826|401000|Fournisseurs|||P00266|20260826|Facture FRN-0803 - Fournisseur D|0.000|41406.193|||20260826||TND
+AC|Achats|252|20260811|601000|Achats matières premières|||P00267|20260811|Achat MP - Fournisseur E|34506.926|0.000|||20260811||TND
+AC|Achats|252|20260811|445000|Etat - TVA déductible|||P00267|20260811|TVA déductible 19% - Fournisseur E|6556.316|0.000|||20260811||TND
+AC|Achats|252|20260811|401000|Fournisseurs|||P00267|20260811|Facture FRN-0804 - Fournisseur E|0.000|41063.242|||20260811||TND
+AC|Achats|253|20260808|601000|Achats matières premières|||P00268|20260808|Achat MP - Fournisseur F|32329.204|0.000|||20260808||TND
+AC|Achats|253|20260808|445000|Etat - TVA déductible|||P00268|20260808|TVA déductible 19% - Fournisseur F|6142.549|0.000|||20260808||TND
+AC|Achats|253|20260808|401000|Fournisseurs|||P00268|20260808|Facture FRN-0805 - Fournisseur F|0.000|38471.753|||20260808||TND
+PA|Paie|254|20260827|641000|Salaires et appointements|||P00269|20260827|Salaires bruts 08/2026|84589.094|0.000|||20260827||TND
+PA|Paie|254|20260827|645000|Charges sociales (patronales CNSS)|||P00269|20260827|Charges patronales CNSS 08/2026|13957.201|0.000|||20260827||TND
+PA|Paie|254|20260827|421000|Personnel - Rémunérations dues|||P00269|20260827|Net à payer personnel|0.000|66402.439|||20260827||TND
+PA|Paie|254|20260827|431000|Sécurité sociale (CNSS)|||P00269|20260827|CNSS à payer|0.000|32143.856|||20260827||TND
+AC|Achats|255|20260811|606100|Fournitures non stockables (électricité)|||P00270|20260811|Electricité STEG|13760.043|0.000|||20260811||TND
+AC|Achats|255|20260811|401000|Fournisseurs|||P00270|20260811|Facture services - Electricité STEG|0.000|13760.043|||20260811||TND
+AC|Achats|256|20260825|606200|Fournitures (eau)|||P00271|20260825|Eau SONEDE|3271.215|0.000|||20260825||TND
+AC|Achats|256|20260825|401000|Fournisseurs|||P00271|20260825|Facture services - Eau SONEDE|0.000|3271.215|||20260825||TND
+AC|Achats|257|20260812|606300|Combustibles (gasoil)|||P00272|20260812|Gasoil flotte transport|21803.831|0.000|||20260812||TND
+AC|Achats|257|20260812|401000|Fournisseurs|||P00272|20260812|Facture services - Gasoil flotte transp|0.000|21803.831|||20260812||TND
+AC|Achats|258|20260828|613000|Locations|||P00273|20260828|Loyer locaux industriels|16899.967|0.000|||20260828||TND
+AC|Achats|258|20260828|401000|Fournisseurs|||P00273|20260828|Facture services - Loyer locaux industr|0.000|16899.967|||20260828||TND
+AC|Achats|259|20260822|616000|Primes d'assurance|||P00274|20260822|Assurances|6492.690|0.000|||20260822||TND
+AC|Achats|259|20260822|401000|Fournisseurs|||P00274|20260822|Facture services - Assurances|0.000|6492.690|||20260822||TND
+AC|Achats|260|20260817|624000|Transport sur ventes|||P00275|20260817|Transport sur ventes|11154.171|0.000|||20260817||TND
+AC|Achats|260|20260817|401000|Fournisseurs|||P00275|20260817|Facture services - Transport sur ventes|0.000|11154.171|||20260817||TND
+AC|Achats|261|20260810|626000|Frais postaux et télécom|||P00276|20260810|Télécom Tunisie Telecom|3019.890|0.000|||20260810||TND
+AC|Achats|261|20260810|401000|Fournisseurs|||P00276|20260810|Facture services - Télécom Tunisie Tele|0.000|3019.890|||20260810||TND
+AC|Achats|262|20260813|627000|Services bancaires|||P00277|20260813|Frais bancaires|2005.800|0.000|||20260813||TND
+AC|Achats|262|20260813|401000|Fournisseurs|||P00277|20260813|Facture services - Frais bancaires|0.000|2005.800|||20260813||TND
+AC|Achats|263|20260817|623000|Publicité et marketing|||P00278|20260817|Marketing et publicité|6359.206|0.000|||20260817||TND
+AC|Achats|263|20260817|401000|Fournisseurs|||P00278|20260817|Facture services - Marketing et publici|0.000|6359.206|||20260817||TND
+AC|Achats|264|20260826|615000|Entretien et réparations|||P00279|20260826|Entretien matériel|7148.952|0.000|||20260826||TND
+AC|Achats|264|20260826|401000|Fournisseurs|||P00279|20260826|Facture services - Entretien matériel|0.000|7148.952|||20260826||TND
+BQ|Banque|265|20260827|401000|Fournisseurs|||P00280|20260827|Règlements fournisseurs 08/2026|192911.234|0.000|||20260827||TND
+BQ|Banque|265|20260827|512100|Banque BIAT - compte courant|||P00280|20260827|Sortie banque BIAT 08|0.000|192911.234|||20260827||TND
+BQ|Banque|266|20260829|512100|Banque BIAT - compte courant|||P00281|20260829|Encaissements clients 08/2026|173771.728|0.000|||20260829||TND
+BQ|Banque|266|20260829|411000|Clients|||P00281|20260829|Règlements clients|0.000|173771.728|||20260829||TND
+BQ|Banque|267|20260805|661000|Charges d'intérêts|||P00282|20260805|Intérêts emprunt BIAT 08/2026|10208.333|0.000|||20260805||TND
+BQ|Banque|267|20260805|512100|Banque BIAT - compte courant|||P00282|20260805|Prélèvement BIAT|0.000|10208.333|||20260805||TND
+VE|Ventes|268|20260927|411000|Clients|||P00283|20260927|Facture VEN-0900 - Client A|54551.981|0.000|||20260927||TND
+VE|Ventes|268|20260927|701000|Ventes de produits finis|||P00283|20260927|Vente produit fini - Client A|0.000|45842.001|||20260927||TND
+VE|Ventes|268|20260927|445700|Etat - TVA collectée|||P00283|20260927|TVA 19% sur vente - Client A|0.000|8709.980|||20260927||TND
+VE|Ventes|269|20260918|411000|Clients|||P00284|20260918|Facture VEN-0901 - Client B|81363.106|0.000|||20260918||TND
+VE|Ventes|269|20260918|701000|Ventes de produits finis|||P00284|20260918|Vente produit fini - Client B|0.000|68372.358|||20260918||TND
+VE|Ventes|269|20260918|445700|Etat - TVA collectée|||P00284|20260918|TVA 19% sur vente - Client B|0.000|12990.748|||20260918||TND
+VE|Ventes|270|20260921|411000|Clients|||P00285|20260921|Facture VEN-0902 - Client C|47002.056|0.000|||20260921||TND
+VE|Ventes|270|20260921|701000|Ventes de produits finis|||P00285|20260921|Vente produit fini - Client C|0.000|39497.526|||20260921||TND
+VE|Ventes|270|20260921|445700|Etat - TVA collectée|||P00285|20260921|TVA 19% sur vente - Client C|0.000|7504.530|||20260921||TND
+VE|Ventes|271|20260926|411000|Clients|||P00286|20260926|Facture VEN-0903 - Client D|76420.191|0.000|||20260926||TND
+VE|Ventes|271|20260926|701000|Ventes de produits finis|||P00286|20260926|Vente produit fini - Client D|0.000|64218.648|||20260926||TND
+VE|Ventes|271|20260926|445700|Etat - TVA collectée|||P00286|20260926|TVA 19% sur vente - Client D|0.000|12201.543|||20260926||TND
+VE|Ventes|272|20260921|411000|Clients|||P00287|20260921|Facture VEN-0904 - Client E|72504.484|0.000|||20260921||TND
+VE|Ventes|272|20260921|701000|Ventes de produits finis|||P00287|20260921|Vente produit fini - Client E|0.000|60928.138|||20260921||TND
+VE|Ventes|272|20260921|445700|Etat - TVA collectée|||P00287|20260921|TVA 19% sur vente - Client E|0.000|11576.346|||20260921||TND
+VE|Ventes|273|20260918|411000|Clients|||P00288|20260918|Facture VEN-0905 - Client F|52609.870|0.000|||20260918||TND
+VE|Ventes|273|20260918|701000|Ventes de produits finis|||P00288|20260918|Vente produit fini - Client F|0.000|44209.975|||20260918||TND
+VE|Ventes|273|20260918|445700|Etat - TVA collectée|||P00288|20260918|TVA 19% sur vente - Client F|0.000|8399.895|||20260918||TND
+VE|Ventes|274|20260919|411000|Clients|||P00289|20260919|Facture VEN-0906 - Client G|53592.282|0.000|||20260919||TND
+VE|Ventes|274|20260919|701000|Ventes de produits finis|||P00289|20260919|Vente produit fini - Client G|0.000|45035.531|||20260919||TND
+VE|Ventes|274|20260919|445700|Etat - TVA collectée|||P00289|20260919|TVA 19% sur vente - Client G|0.000|8556.751|||20260919||TND
+VE|Ventes|275|20260907|411000|Clients|||P00290|20260907|Facture VEN-0907 - Client H|68848.478|0.000|||20260907||TND
+VE|Ventes|275|20260907|701000|Ventes de produits finis|||P00290|20260907|Vente produit fini - Client H|0.000|57855.864|||20260907||TND
+VE|Ventes|275|20260907|445700|Etat - TVA collectée|||P00290|20260907|TVA 19% sur vente - Client H|0.000|10992.614|||20260907||TND
+VE|Ventes|276|20260917|411000|Clients|||P00291|20260917|Facture VEN-0908 - Client A|53805.241|0.000|||20260917||TND
+VE|Ventes|276|20260917|701000|Ventes de produits finis|||P00291|20260917|Vente produit fini - Client A|0.000|45214.488|||20260917||TND
+VE|Ventes|276|20260917|445700|Etat - TVA collectée|||P00291|20260917|TVA 19% sur vente - Client A|0.000|8590.753|||20260917||TND
+AC|Achats|277|20260922|601000|Achats matières premières|||P00292|20260922|Achat MP - Fournisseur A|31615.894|0.000|||20260922||TND
+AC|Achats|277|20260922|445000|Etat - TVA déductible|||P00292|20260922|TVA déductible 19% - Fournisseur A|6007.020|0.000|||20260922||TND
+AC|Achats|277|20260922|401000|Fournisseurs|||P00292|20260922|Facture FRN-0900 - Fournisseur A|0.000|37622.914|||20260922||TND
+AC|Achats|278|20260926|601000|Achats matières premières|||P00293|20260926|Achat MP - Fournisseur B|37655.074|0.000|||20260926||TND
+AC|Achats|278|20260926|445000|Etat - TVA déductible|||P00293|20260926|TVA déductible 19% - Fournisseur B|7154.464|0.000|||20260926||TND
+AC|Achats|278|20260926|401000|Fournisseurs|||P00293|20260926|Facture FRN-0901 - Fournisseur B|0.000|44809.538|||20260926||TND
+AC|Achats|279|20260922|601000|Achats matières premières|||P00294|20260922|Achat MP - Fournisseur C|30673.701|0.000|||20260922||TND
+AC|Achats|279|20260922|445000|Etat - TVA déductible|||P00294|20260922|TVA déductible 19% - Fournisseur C|5828.003|0.000|||20260922||TND
+AC|Achats|279|20260922|401000|Fournisseurs|||P00294|20260922|Facture FRN-0902 - Fournisseur C|0.000|36501.704|||20260922||TND
+AC|Achats|280|20260916|601000|Achats matières premières|||P00295|20260916|Achat MP - Fournisseur D|26669.770|0.000|||20260916||TND
+AC|Achats|280|20260916|445000|Etat - TVA déductible|||P00295|20260916|TVA déductible 19% - Fournisseur D|5067.256|0.000|||20260916||TND
+AC|Achats|280|20260916|401000|Fournisseurs|||P00295|20260916|Facture FRN-0903 - Fournisseur D|0.000|31737.026|||20260916||TND
+AC|Achats|281|20260911|601000|Achats matières premières|||P00296|20260911|Achat MP - Fournisseur E|30556.072|0.000|||20260911||TND
+AC|Achats|281|20260911|445000|Etat - TVA déductible|||P00296|20260911|TVA déductible 19% - Fournisseur E|5805.654|0.000|||20260911||TND
+AC|Achats|281|20260911|401000|Fournisseurs|||P00296|20260911|Facture FRN-0904 - Fournisseur E|0.000|36361.726|||20260911||TND
+AC|Achats|282|20260912|601000|Achats matières premières|||P00297|20260912|Achat MP - Fournisseur F|32665.331|0.000|||20260912||TND
+AC|Achats|282|20260912|445000|Etat - TVA déductible|||P00297|20260912|TVA déductible 19% - Fournisseur F|6206.413|0.000|||20260912||TND
+AC|Achats|282|20260912|401000|Fournisseurs|||P00297|20260912|Facture FRN-0905 - Fournisseur F|0.000|38871.744|||20260912||TND
+AC|Achats|283|20260919|601000|Achats matières premières|||P00298|20260919|Achat MP - Fournisseur A|26746.360|0.000|||20260919||TND
+AC|Achats|283|20260919|445000|Etat - TVA déductible|||P00298|20260919|TVA déductible 19% - Fournisseur A|5081.808|0.000|||20260919||TND
+AC|Achats|283|20260919|401000|Fournisseurs|||P00298|20260919|Facture FRN-0906 - Fournisseur A|0.000|31828.168|||20260919||TND
+PA|Paie|284|20260927|641000|Salaires et appointements|||P00299|20260927|Salaires bruts 09/2026|83712.619|0.000|||20260927||TND
+PA|Paie|284|20260927|645000|Charges sociales (patronales CNSS)|||P00299|20260927|Charges patronales CNSS 09/2026|13812.582|0.000|||20260927||TND
+PA|Paie|284|20260927|421000|Personnel - Rémunérations dues|||P00299|20260927|Net à payer personnel|0.000|65714.406|||20260927||TND
+PA|Paie|284|20260927|431000|Sécurité sociale (CNSS)|||P00299|20260927|CNSS à payer|0.000|31810.795|||20260927||TND
+AC|Achats|285|20260914|606100|Fournitures non stockables (électricité)|||P00300|20260914|Electricité STEG|13720.658|0.000|||20260914||TND
+AC|Achats|285|20260914|401000|Fournisseurs|||P00300|20260914|Facture services - Electricité STEG|0.000|13720.658|||20260914||TND
+AC|Achats|286|20260914|606200|Fournitures (eau)|||P00301|20260914|Eau SONEDE|3332.108|0.000|||20260914||TND
+AC|Achats|286|20260914|401000|Fournisseurs|||P00301|20260914|Facture services - Eau SONEDE|0.000|3332.108|||20260914||TND
+AC|Achats|287|20260912|606300|Combustibles (gasoil)|||P00302|20260912|Gasoil flotte transport|21625.419|0.000|||20260912||TND
+AC|Achats|287|20260912|401000|Fournisseurs|||P00302|20260912|Facture services - Gasoil flotte transp|0.000|21625.419|||20260912||TND
+AC|Achats|288|20260920|613000|Locations|||P00303|20260920|Loyer locaux industriels|18153.400|0.000|||20260920||TND
+AC|Achats|288|20260920|401000|Fournisseurs|||P00303|20260920|Facture services - Loyer locaux industr|0.000|18153.400|||20260920||TND
+AC|Achats|289|20260923|616000|Primes d'assurance|||P00304|20260923|Assurances|5930.945|0.000|||20260923||TND
+AC|Achats|289|20260923|401000|Fournisseurs|||P00304|20260923|Facture services - Assurances|0.000|5930.945|||20260923||TND
+AC|Achats|290|20260923|624000|Transport sur ventes|||P00305|20260923|Transport sur ventes|11734.744|0.000|||20260923||TND
+AC|Achats|290|20260923|401000|Fournisseurs|||P00305|20260923|Facture services - Transport sur ventes|0.000|11734.744|||20260923||TND
+AC|Achats|291|20260928|626000|Frais postaux et télécom|||P00306|20260928|Télécom Tunisie Telecom|3049.795|0.000|||20260928||TND
+AC|Achats|291|20260928|401000|Fournisseurs|||P00306|20260928|Facture services - Télécom Tunisie Tele|0.000|3049.795|||20260928||TND
+AC|Achats|292|20260910|627000|Services bancaires|||P00307|20260910|Frais bancaires|2035.558|0.000|||20260910||TND
+AC|Achats|292|20260910|401000|Fournisseurs|||P00307|20260910|Facture services - Frais bancaires|0.000|2035.558|||20260910||TND
+AC|Achats|293|20260928|623000|Publicité et marketing|||P00308|20260928|Marketing et publicité|6637.318|0.000|||20260928||TND
+AC|Achats|293|20260928|401000|Fournisseurs|||P00308|20260928|Facture services - Marketing et publici|0.000|6637.318|||20260928||TND
+AC|Achats|294|20260910|615000|Entretien et réparations|||P00309|20260910|Entretien matériel|7837.548|0.000|||20260910||TND
+AC|Achats|294|20260910|401000|Fournisseurs|||P00309|20260910|Facture services - Entretien matériel|0.000|7837.548|||20260910||TND
+BQ|Banque|295|20260927|401000|Fournisseurs|||P00310|20260927|Règlements fournisseurs 09/2026|196511.453|0.000|||20260927||TND
+BQ|Banque|295|20260927|512100|Banque BIAT - compte courant|||P00310|20260927|Sortie banque BIAT 09|0.000|196511.453|||20260927||TND
+BQ|Banque|296|20260929|512100|Banque BIAT - compte courant|||P00311|20260929|Encaissements clients 09/2026|184462.858|0.000|||20260929||TND
+BQ|Banque|296|20260929|411000|Clients|||P00311|20260929|Règlements clients|0.000|184462.858|||20260929||TND
+BQ|Banque|297|20260905|661000|Charges d'intérêts|||P00312|20260905|Intérêts emprunt BIAT 09/2026|10208.333|0.000|||20260905||TND
+BQ|Banque|297|20260905|512100|Banque BIAT - compte courant|||P00312|20260905|Prélèvement BIAT|0.000|10208.333|||20260905||TND
+OD|Opérations diverses|298|20260930|681000|Dotations aux amortissements|||P00313|20260930|Dotation amortissements Q3 2026|92500.000|0.000|||20260930||TND
+OD|Opérations diverses|298|20260930|281500|Amortissements matériel industriel|||P00313|20260930|Amortissement matériel industriel Q3|0.000|60125.000|||20260930||TND
+OD|Opérations diverses|298|20260930|281300|Amortissements constructions|||P00313|20260930|Amortissement constructions Q3|0.000|32375.000|||20260930||TND
+VE|Ventes|299|20261019|411000|Clients|||P00314|20261019|Facture VEN-1000 - Client A|37244.983|0.000|||20261019||TND
+VE|Ventes|299|20261019|701000|Ventes de produits finis|||P00314|20261019|Vente produit fini - Client A|0.000|31298.305|||20261019||TND
+VE|Ventes|299|20261019|445700|Etat - TVA collectée|||P00314|20261019|TVA 19% sur vente - Client A|0.000|5946.678|||20261019||TND
+VE|Ventes|300|20261019|411000|Clients|||P00315|20261019|Facture VEN-1001 - Client B|38691.993|0.000|||20261019||TND
+VE|Ventes|300|20261019|701000|Ventes de produits finis|||P00315|20261019|Vente produit fini - Client B|0.000|32514.280|||20261019||TND
+VE|Ventes|300|20261019|445700|Etat - TVA collectée|||P00315|20261019|TVA 19% sur vente - Client B|0.000|6177.713|||20261019||TND
+VE|Ventes|301|20261009|411000|Clients|||P00316|20261009|Facture VEN-1002 - Client C|30078.381|0.000|||20261009||TND
+VE|Ventes|301|20261009|701000|Ventes de produits finis|||P00316|20261009|Vente produit fini - Client C|0.000|25275.950|||20261009||TND
+VE|Ventes|301|20261009|445700|Etat - TVA collectée|||P00316|20261009|TVA 19% sur vente - Client C|0.000|4802.431|||20261009||TND
+VE|Ventes|302|20261010|411000|Clients|||P00317|20261010|Facture VEN-1003 - Client D|28630.237|0.000|||20261010||TND
+VE|Ventes|302|20261010|701000|Ventes de produits finis|||P00317|20261010|Vente produit fini - Client D|0.000|24059.023|||20261010||TND
+VE|Ventes|302|20261010|445700|Etat - TVA collectée|||P00317|20261010|TVA 19% sur vente - Client D|0.000|4571.214|||20261010||TND
+VE|Ventes|303|20261002|411000|Clients|||P00318|20261002|Facture VEN-1004 - Client E|27331.756|0.000|||20261002||TND
+VE|Ventes|303|20261002|701000|Ventes de produits finis|||P00318|20261002|Vente produit fini - Client E|0.000|22967.862|||20261002||TND
+VE|Ventes|303|20261002|445700|Etat - TVA collectée|||P00318|20261002|TVA 19% sur vente - Client E|0.000|4363.894|||20261002||TND
+VE|Ventes|304|20261023|411000|Clients|||P00319|20261023|Facture VEN-1005 - Client F|35355.150|0.000|||20261023||TND
+VE|Ventes|304|20261023|701000|Ventes de produits finis|||P00319|20261023|Vente produit fini - Client F|0.000|29710.210|||20261023||TND
+VE|Ventes|304|20261023|445700|Etat - TVA collectée|||P00319|20261023|TVA 19% sur vente - Client F|0.000|5644.940|||20261023||TND
+VE|Ventes|305|20261014|411000|Clients|||P00320|20261014|Facture VEN-1006 - Client G|36600.029|0.000|||20261014||TND
+VE|Ventes|305|20261014|701000|Ventes de produits finis|||P00320|20261014|Vente produit fini - Client G|0.000|30756.327|||20261014||TND
+VE|Ventes|305|20261014|445700|Etat - TVA collectée|||P00320|20261014|TVA 19% sur vente - Client G|0.000|5843.702|||20261014||TND
+VE|Ventes|306|20261016|411000|Clients|||P00321|20261016|Facture VEN-1007 - Client H|41999.736|0.000|||20261016||TND
+VE|Ventes|306|20261016|701000|Ventes de produits finis|||P00321|20261016|Vente produit fini - Client H|0.000|35293.896|||20261016||TND
+VE|Ventes|306|20261016|445700|Etat - TVA collectée|||P00321|20261016|TVA 19% sur vente - Client H|0.000|6705.840|||20261016||TND
+VE|Ventes|307|20261021|411000|Clients|||P00322|20261021|Facture VEN-1008 - Client A|31346.882|0.000|||20261021||TND
+VE|Ventes|307|20261021|701000|Ventes de produits finis|||P00322|20261021|Vente produit fini - Client A|0.000|26341.918|||20261021||TND
+VE|Ventes|307|20261021|445700|Etat - TVA collectée|||P00322|20261021|TVA 19% sur vente - Client A|0.000|5004.964|||20261021||TND
+VE|Ventes|308|20261014|411000|Clients|||P00323|20261014|Facture VEN-1009 - Client B|32943.607|0.000|||20261014||TND
+VE|Ventes|308|20261014|701000|Ventes de produits finis|||P00323|20261014|Vente produit fini - Client B|0.000|27683.703|||20261014||TND
+VE|Ventes|308|20261014|445700|Etat - TVA collectée|||P00323|20261014|TVA 19% sur vente - Client B|0.000|5259.904|||20261014||TND
+VE|Ventes|309|20261023|411000|Clients|||P00324|20261023|Facture VEN-1010 - Client C|17332.938|0.000|||20261023||TND
+VE|Ventes|309|20261023|701000|Ventes de produits finis|||P00324|20261023|Vente produit fini - Client C|0.000|14565.494|||20261023||TND
+VE|Ventes|309|20261023|445700|Etat - TVA collectée|||P00324|20261023|TVA 19% sur vente - Client C|0.000|2767.444|||20261023||TND
+AC|Achats|310|20261006|601000|Achats matières premières|||P00325|20261006|Achat MP - Fournisseur A|37279.121|0.000|||20261006||TND
+AC|Achats|310|20261006|445000|Etat - TVA déductible|||P00325|20261006|TVA déductible 19% - Fournisseur A|7083.033|0.000|||20261006||TND
+AC|Achats|310|20261006|401000|Fournisseurs|||P00325|20261006|Facture FRN-1000 - Fournisseur A|0.000|44362.154|||20261006||TND
+AC|Achats|311|20261007|601000|Achats matières premières|||P00326|20261007|Achat MP - Fournisseur B|20973.115|0.000|||20261007||TND
+AC|Achats|311|20261007|445000|Etat - TVA déductible|||P00326|20261007|TVA déductible 19% - Fournisseur B|3984.892|0.000|||20261007||TND
+AC|Achats|311|20261007|401000|Fournisseurs|||P00326|20261007|Facture FRN-1001 - Fournisseur B|0.000|24958.007|||20261007||TND
+AC|Achats|312|20261014|601000|Achats matières premières|||P00327|20261014|Achat MP - Fournisseur C|26505.881|0.000|||20261014||TND
+AC|Achats|312|20261014|445000|Etat - TVA déductible|||P00327|20261014|TVA déductible 19% - Fournisseur C|5036.117|0.000|||20261014||TND
+AC|Achats|312|20261014|401000|Fournisseurs|||P00327|20261014|Facture FRN-1002 - Fournisseur C|0.000|31541.998|||20261014||TND
+AC|Achats|313|20261016|601000|Achats matières premières|||P00328|20261016|Achat MP - Fournisseur D|26495.760|0.000|||20261016||TND
+AC|Achats|313|20261016|445000|Etat - TVA déductible|||P00328|20261016|TVA déductible 19% - Fournisseur D|5034.194|0.000|||20261016||TND
+AC|Achats|313|20261016|401000|Fournisseurs|||P00328|20261016|Facture FRN-1003 - Fournisseur D|0.000|31529.954|||20261016||TND
+AC|Achats|314|20261026|601000|Achats matières premières|||P00329|20261026|Achat MP - Fournisseur E|37534.497|0.000|||20261026||TND
+AC|Achats|314|20261026|445000|Etat - TVA déductible|||P00329|20261026|TVA déductible 19% - Fournisseur E|7131.554|0.000|||20261026||TND
+AC|Achats|314|20261026|401000|Fournisseurs|||P00329|20261026|Facture FRN-1004 - Fournisseur E|0.000|44666.051|||20261026||TND
+AC|Achats|315|20261010|601000|Achats matières premières|||P00330|20261010|Achat MP - Fournisseur F|34985.853|0.000|||20261010||TND
+AC|Achats|315|20261010|445000|Etat - TVA déductible|||P00330|20261010|TVA déductible 19% - Fournisseur F|6647.312|0.000|||20261010||TND
+AC|Achats|315|20261010|401000|Fournisseurs|||P00330|20261010|Facture FRN-1005 - Fournisseur F|0.000|41633.165|||20261010||TND
+AC|Achats|316|20261015|601000|Achats matières premières|||P00331|20261015|Achat MP - Fournisseur A|25006.588|0.000|||20261015||TND
+AC|Achats|316|20261015|445000|Etat - TVA déductible|||P00331|20261015|TVA déductible 19% - Fournisseur A|4751.252|0.000|||20261015||TND
+AC|Achats|316|20261015|401000|Fournisseurs|||P00331|20261015|Facture FRN-1006 - Fournisseur A|0.000|29757.840|||20261015||TND
+AC|Achats|317|20261004|601000|Achats matières premières|||P00332|20261004|Achat MP - Fournisseur B|29360.531|0.000|||20261004||TND
+AC|Achats|317|20261004|445000|Etat - TVA déductible|||P00332|20261004|TVA déductible 19% - Fournisseur B|5578.501|0.000|||20261004||TND
+AC|Achats|317|20261004|401000|Fournisseurs|||P00332|20261004|Facture FRN-1007 - Fournisseur B|0.000|34939.032|||20261004||TND
+AC|Achats|318|20261025|601000|Achats matières premières|||P00333|20261025|Achat MP - Fournisseur C|30740.631|0.000|||20261025||TND
+AC|Achats|318|20261025|445000|Etat - TVA déductible|||P00333|20261025|TVA déductible 19% - Fournisseur C|5840.720|0.000|||20261025||TND
+AC|Achats|318|20261025|401000|Fournisseurs|||P00333|20261025|Facture FRN-1008 - Fournisseur C|0.000|36581.351|||20261025||TND
+PA|Paie|319|20261027|641000|Salaires et appointements|||P00334|20261027|Salaires bruts 10/2026|86331.581|0.000|||20261027||TND
+PA|Paie|319|20261027|645000|Charges sociales (patronales CNSS)|||P00334|20261027|Charges patronales CNSS 10/2026|14244.711|0.000|||20261027||TND
+PA|Paie|319|20261027|421000|Personnel - Rémunérations dues|||P00334|20261027|Net à payer personnel|0.000|67770.291|||20261027||TND
+PA|Paie|319|20261027|431000|Sécurité sociale (CNSS)|||P00334|20261027|CNSS à payer|0.000|32806.001|||20261027||TND
+AC|Achats|320|20261021|606100|Fournitures non stockables (électricité)|||P00335|20261021|Electricité STEG|13700.244|0.000|||20261021||TND
+AC|Achats|320|20261021|401000|Fournisseurs|||P00335|20261021|Facture services - Electricité STEG|0.000|13700.244|||20261021||TND
+AC|Achats|321|20261012|606200|Fournitures (eau)|||P00336|20261012|Eau SONEDE|3379.989|0.000|||20261012||TND
+AC|Achats|321|20261012|401000|Fournisseurs|||P00336|20261012|Facture services - Eau SONEDE|0.000|3379.989|||20261012||TND
+AC|Achats|322|20261011|606300|Combustibles (gasoil)|||P00337|20261011|Gasoil flotte transport|23118.626|0.000|||20261011||TND
+AC|Achats|322|20261011|401000|Fournisseurs|||P00337|20261011|Facture services - Gasoil flotte transp|0.000|23118.626|||20261011||TND
+AC|Achats|323|20261017|613000|Locations|||P00338|20261017|Loyer locaux industriels|16917.698|0.000|||20261017||TND
+AC|Achats|323|20261017|401000|Fournisseurs|||P00338|20261017|Facture services - Loyer locaux industr|0.000|16917.698|||20261017||TND
+AC|Achats|324|20261010|616000|Primes d'assurance|||P00339|20261010|Assurances|6657.736|0.000|||20261010||TND
+AC|Achats|324|20261010|401000|Fournisseurs|||P00339|20261010|Facture services - Assurances|0.000|6657.736|||20261010||TND
+AC|Achats|325|20261017|624000|Transport sur ventes|||P00340|20261017|Transport sur ventes|11102.930|0.000|||20261017||TND
+AC|Achats|325|20261017|401000|Fournisseurs|||P00340|20261017|Facture services - Transport sur ventes|0.000|11102.930|||20261017||TND
+AC|Achats|326|20261013|626000|Frais postaux et télécom|||P00341|20261013|Télécom Tunisie Telecom|2835.823|0.000|||20261013||TND
+AC|Achats|326|20261013|401000|Fournisseurs|||P00341|20261013|Facture services - Télécom Tunisie Tele|0.000|2835.823|||20261013||TND
+AC|Achats|327|20261016|627000|Services bancaires|||P00342|20261016|Frais bancaires|1886.713|0.000|||20261016||TND
+AC|Achats|327|20261016|401000|Fournisseurs|||P00342|20261016|Facture services - Frais bancaires|0.000|1886.713|||20261016||TND
+AC|Achats|328|20261018|623000|Publicité et marketing|||P00343|20261018|Marketing et publicité|4924.550|0.000|||20261018||TND
+AC|Achats|328|20261018|401000|Fournisseurs|||P00343|20261018|Facture services - Marketing et publici|0.000|4924.550|||20261018||TND
+AC|Achats|329|20261015|615000|Entretien et réparations|||P00344|20261015|Entretien matériel|7352.485|0.000|||20261015||TND
+AC|Achats|329|20261015|401000|Fournisseurs|||P00344|20261015|Facture services - Entretien matériel|0.000|7352.485|||20261015||TND
+BQ|Banque|330|20261027|401000|Fournisseurs|||P00345|20261027|Règlements fournisseurs 10/2026|202046.432|0.000|||20261027||TND
+BQ|Banque|330|20261027|512100|Banque BIAT - compte courant|||P00345|20261027|Sortie banque BIAT 10|0.000|202046.432|||20261027||TND
+BQ|Banque|331|20261029|512100|Banque BIAT - compte courant|||P00346|20261029|Encaissements clients 10/2026|97291.886|0.000|||20261029||TND
+BQ|Banque|331|20261029|411000|Clients|||P00346|20261029|Règlements clients|0.000|97291.886|||20261029||TND
+BQ|Banque|332|20261005|661000|Charges d'intérêts|||P00347|20261005|Intérêts emprunt BIAT 10/2026|10208.333|0.000|||20261005||TND
+BQ|Banque|332|20261005|512100|Banque BIAT - compte courant|||P00347|20261005|Prélèvement BIAT|0.000|10208.333|||20261005||TND
+VE|Ventes|333|20261111|411000|Clients|||P00348|20261111|Facture VEN-1100 - Client A|26551.335|0.000|||20261111||TND
+VE|Ventes|333|20261111|701000|Ventes de produits finis|||P00348|20261111|Vente produit fini - Client A|0.000|22312.046|||20261111||TND
+VE|Ventes|333|20261111|445700|Etat - TVA collectée|||P00348|20261111|TVA 19% sur vente - Client A|0.000|4239.289|||20261111||TND
+VE|Ventes|334|20261102|411000|Clients|||P00349|20261102|Facture VEN-1101 - Client B|57328.156|0.000|||20261102||TND
+VE|Ventes|334|20261102|701000|Ventes de produits finis|||P00349|20261102|Vente produit fini - Client B|0.000|48174.921|||20261102||TND
+VE|Ventes|334|20261102|445700|Etat - TVA collectée|||P00349|20261102|TVA 19% sur vente - Client B|0.000|9153.235|||20261102||TND
+VE|Ventes|335|20261120|411000|Clients|||P00350|20261120|Facture VEN-1102 - Client C|47896.252|0.000|||20261120||TND
+VE|Ventes|335|20261120|701000|Ventes de produits finis|||P00350|20261120|Vente produit fini - Client C|0.000|40248.951|||20261120||TND
+VE|Ventes|335|20261120|445700|Etat - TVA collectée|||P00350|20261120|TVA 19% sur vente - Client C|0.000|7647.301|||20261120||TND
+VE|Ventes|336|20261114|411000|Clients|||P00351|20261114|Facture VEN-1103 - Client D|37371.209|0.000|||20261114||TND
+VE|Ventes|336|20261114|701000|Ventes de produits finis|||P00351|20261114|Vente produit fini - Client D|0.000|31404.377|||20261114||TND
+VE|Ventes|336|20261114|445700|Etat - TVA collectée|||P00351|20261114|TVA 19% sur vente - Client D|0.000|5966.832|||20261114||TND
+VE|Ventes|337|20261124|411000|Clients|||P00352|20261124|Facture VEN-1104 - Client E|29934.698|0.000|||20261124||TND
+VE|Ventes|337|20261124|701000|Ventes de produits finis|||P00352|20261124|Vente produit fini - Client E|0.000|25155.208|||20261124||TND
+VE|Ventes|337|20261124|445700|Etat - TVA collectée|||P00352|20261124|TVA 19% sur vente - Client E|0.000|4779.490|||20261124||TND
+VE|Ventes|338|20261120|411000|Clients|||P00353|20261120|Facture VEN-1105 - Client F|48393.725|0.000|||20261120||TND
+VE|Ventes|338|20261120|701000|Ventes de produits finis|||P00353|20261120|Vente produit fini - Client F|0.000|40666.996|||20261120||TND
+VE|Ventes|338|20261120|445700|Etat - TVA collectée|||P00353|20261120|TVA 19% sur vente - Client F|0.000|7726.729|||20261120||TND
+VE|Ventes|339|20261122|411000|Clients|||P00354|20261122|Facture VEN-1106 - Client G|31604.033|0.000|||20261122||TND
+VE|Ventes|339|20261122|701000|Ventes de produits finis|||P00354|20261122|Vente produit fini - Client G|0.000|26558.011|||20261122||TND
+VE|Ventes|339|20261122|445700|Etat - TVA collectée|||P00354|20261122|TVA 19% sur vente - Client G|0.000|5046.022|||20261122||TND
+VE|Ventes|340|20261124|411000|Clients|||P00355|20261124|Facture VEN-1107 - Client H|51463.443|0.000|||20261124||TND
+VE|Ventes|340|20261124|701000|Ventes de produits finis|||P00355|20261124|Vente produit fini - Client H|0.000|43246.591|||20261124||TND
+VE|Ventes|340|20261124|445700|Etat - TVA collectée|||P00355|20261124|TVA 19% sur vente - Client H|0.000|8216.852|||20261124||TND
+VE|Ventes|341|20261123|411000|Clients|||P00356|20261123|Facture VEN-1108 - Client A|45011.422|0.000|||20261123||TND
+VE|Ventes|341|20261123|701000|Ventes de produits finis|||P00356|20261123|Vente produit fini - Client A|0.000|37824.724|||20261123||TND
+VE|Ventes|341|20261123|445700|Etat - TVA collectée|||P00356|20261123|TVA 19% sur vente - Client A|0.000|7186.698|||20261123||TND
+AC|Achats|342|20261127|601000|Achats matières premières|||P00357|20261127|Achat MP - Fournisseur A|61396.011|0.000|||20261127||TND
+AC|Achats|342|20261127|445000|Etat - TVA déductible|||P00357|20261127|TVA déductible 19% - Fournisseur A|11665.242|0.000|||20261127||TND
+AC|Achats|342|20261127|401000|Fournisseurs|||P00357|20261127|Facture FRN-1100 - Fournisseur A|0.000|73061.253|||20261127||TND
+AC|Achats|343|20261127|601000|Achats matières premières|||P00358|20261127|Achat MP - Fournisseur B|32219.005|0.000|||20261127||TND
+AC|Achats|343|20261127|445000|Etat - TVA déductible|||P00358|20261127|TVA déductible 19% - Fournisseur B|6121.611|0.000|||20261127||TND
+AC|Achats|343|20261127|401000|Fournisseurs|||P00358|20261127|Facture FRN-1101 - Fournisseur B|0.000|38340.616|||20261127||TND
+AC|Achats|344|20261119|601000|Achats matières premières|||P00359|20261119|Achat MP - Fournisseur C|44205.440|0.000|||20261119||TND
+AC|Achats|344|20261119|445000|Etat - TVA déductible|||P00359|20261119|TVA déductible 19% - Fournisseur C|8399.034|0.000|||20261119||TND
+AC|Achats|344|20261119|401000|Fournisseurs|||P00359|20261119|Facture FRN-1102 - Fournisseur C|0.000|52604.474|||20261119||TND
+AC|Achats|345|20261113|601000|Achats matières premières|||P00360|20261113|Achat MP - Fournisseur D|33082.071|0.000|||20261113||TND
+AC|Achats|345|20261113|445000|Etat - TVA déductible|||P00360|20261113|TVA déductible 19% - Fournisseur D|6285.593|0.000|||20261113||TND
+AC|Achats|345|20261113|401000|Fournisseurs|||P00360|20261113|Facture FRN-1103 - Fournisseur D|0.000|39367.664|||20261113||TND
+AC|Achats|346|20261122|601000|Achats matières premières|||P00361|20261122|Achat MP - Fournisseur E|41508.420|0.000|||20261122||TND
+AC|Achats|346|20261122|445000|Etat - TVA déductible|||P00361|20261122|TVA déductible 19% - Fournisseur E|7886.600|0.000|||20261122||TND
+AC|Achats|346|20261122|401000|Fournisseurs|||P00361|20261122|Facture FRN-1104 - Fournisseur E|0.000|49395.020|||20261122||TND
+AC|Achats|347|20261115|601000|Achats matières premières|||P00362|20261115|Achat MP - Fournisseur F|56397.493|0.000|||20261115||TND
+AC|Achats|347|20261115|445000|Etat - TVA déductible|||P00362|20261115|TVA déductible 19% - Fournisseur F|10715.524|0.000|||20261115||TND
+AC|Achats|347|20261115|401000|Fournisseurs|||P00362|20261115|Facture FRN-1105 - Fournisseur F|0.000|67113.017|||20261115||TND
+PA|Paie|348|20261127|641000|Salaires et appointements|||P00363|20261127|Salaires bruts 11/2026|85944.492|0.000|||20261127||TND
+PA|Paie|348|20261127|645000|Charges sociales (patronales CNSS)|||P00363|20261127|Charges patronales CNSS 11/2026|14180.841|0.000|||20261127||TND
+PA|Paie|348|20261127|421000|Personnel - Rémunérations dues|||P00363|20261127|Net à payer personnel|0.000|67466.426|||20261127||TND
+PA|Paie|348|20261127|431000|Sécurité sociale (CNSS)|||P00363|20261127|CNSS à payer|0.000|32658.907|||20261127||TND
+AC|Achats|349|20261113|606100|Fournitures non stockables (électricité)|||P00364|20261113|Electricité STEG|14307.218|0.000|||20261113||TND
+AC|Achats|349|20261113|401000|Fournisseurs|||P00364|20261113|Facture services - Electricité STEG|0.000|14307.218|||20261113||TND
+AC|Achats|350|20261121|606200|Fournitures (eau)|||P00365|20261121|Eau SONEDE|3286.774|0.000|||20261121||TND
+AC|Achats|350|20261121|401000|Fournisseurs|||P00365|20261121|Facture services - Eau SONEDE|0.000|3286.774|||20261121||TND
+AC|Achats|351|20261124|606300|Combustibles (gasoil)|||P00366|20261124|Gasoil flotte transport|22912.158|0.000|||20261124||TND
+AC|Achats|351|20261124|401000|Fournisseurs|||P00366|20261124|Facture services - Gasoil flotte transp|0.000|22912.158|||20261124||TND
+AC|Achats|352|20261123|613000|Locations|||P00367|20261123|Loyer locaux industriels|16834.093|0.000|||20261123||TND
+AC|Achats|352|20261123|401000|Fournisseurs|||P00367|20261123|Facture services - Loyer locaux industr|0.000|16834.093|||20261123||TND
+AC|Achats|353|20261126|616000|Primes d'assurance|||P00368|20261126|Assurances|7105.116|0.000|||20261126||TND
+AC|Achats|353|20261126|401000|Fournisseurs|||P00368|20261126|Facture services - Assurances|0.000|7105.116|||20261126||TND
+AC|Achats|354|20261118|624000|Transport sur ventes|||P00369|20261118|Transport sur ventes|12278.190|0.000|||20261118||TND
+AC|Achats|354|20261118|401000|Fournisseurs|||P00369|20261118|Facture services - Transport sur ventes|0.000|12278.190|||20261118||TND
+AC|Achats|355|20261127|626000|Frais postaux et télécom|||P00370|20261127|Télécom Tunisie Telecom|2953.799|0.000|||20261127||TND
+AC|Achats|355|20261127|401000|Fournisseurs|||P00370|20261127|Facture services - Télécom Tunisie Tele|0.000|2953.799|||20261127||TND
+AC|Achats|356|20261124|627000|Services bancaires|||P00371|20261124|Frais bancaires|1875.518|0.000|||20261124||TND
+AC|Achats|356|20261124|401000|Fournisseurs|||P00371|20261124|Facture services - Frais bancaires|0.000|1875.518|||20261124||TND
+AC|Achats|357|20261128|623000|Publicité et marketing|||P00372|20261128|Marketing et publicité|4458.450|0.000|||20261128||TND
+AC|Achats|357|20261128|401000|Fournisseurs|||P00372|20261128|Facture services - Marketing et publici|0.000|4458.450|||20261128||TND
+AC|Achats|358|20261117|615000|Entretien et réparations|||P00373|20261117|Entretien matériel|7676.253|0.000|||20261117||TND
+AC|Achats|358|20261117|401000|Fournisseurs|||P00373|20261117|Facture services - Entretien matériel|0.000|7676.253|||20261117||TND
+BQ|Banque|359|20261127|401000|Fournisseurs|||P00374|20261127|Règlements fournisseurs 11/2026|207161.132|0.000|||20261127||TND
+BQ|Banque|359|20261127|512100|Banque BIAT - compte courant|||P00374|20261127|Sortie banque BIAT 11|0.000|207161.132|||20261127||TND
+BQ|Banque|360|20261129|512100|Banque BIAT - compte courant|||P00375|20261129|Encaissements clients 11/2026|107990.370|0.000|||20261129||TND
+BQ|Banque|360|20261129|411000|Clients|||P00375|20261129|Règlements clients|0.000|107990.370|||20261129||TND
+BQ|Banque|361|20261105|661000|Charges d'intérêts|||P00376|20261105|Intérêts emprunt BIAT 11/2026|10208.333|0.000|||20261105||TND
+BQ|Banque|361|20261105|512100|Banque BIAT - compte courant|||P00376|20261105|Prélèvement BIAT|0.000|10208.333|||20261105||TND
+VE|Ventes|362|20261220|411000|Clients|||P00377|20261220|Facture VEN-1200 - Client A|32281.017|0.000|||20261220||TND
+VE|Ventes|362|20261220|701000|Ventes de produits finis|||P00377|20261220|Vente produit fini - Client A|0.000|27126.905|||20261220||TND
+VE|Ventes|362|20261220|445700|Etat - TVA collectée|||P00377|20261220|TVA 19% sur vente - Client A|0.000|5154.112|||20261220||TND
+VE|Ventes|363|20261214|411000|Clients|||P00378|20261214|Facture VEN-1201 - Client B|24974.836|0.000|||20261214||TND
+VE|Ventes|363|20261214|701000|Ventes de produits finis|||P00378|20261214|Vente produit fini - Client B|0.000|20987.257|||20261214||TND
+VE|Ventes|363|20261214|445700|Etat - TVA collectée|||P00378|20261214|TVA 19% sur vente - Client B|0.000|3987.579|||20261214||TND
+VE|Ventes|364|20261217|411000|Clients|||P00379|20261217|Facture VEN-1202 - Client C|38698.675|0.000|||20261217||TND
+VE|Ventes|364|20261217|701000|Ventes de produits finis|||P00379|20261217|Vente produit fini - Client C|0.000|32519.895|||20261217||TND
+VE|Ventes|364|20261217|445700|Etat - TVA collectée|||P00379|20261217|TVA 19% sur vente - Client C|0.000|6178.780|||20261217||TND
+VE|Ventes|365|20261207|411000|Clients|||P00380|20261207|Facture VEN-1203 - Client D|29006.277|0.000|||20261207||TND
+VE|Ventes|365|20261207|701000|Ventes de produits finis|||P00380|20261207|Vente produit fini - Client D|0.000|24375.023|||20261207||TND
+VE|Ventes|365|20261207|445700|Etat - TVA collectée|||P00380|20261207|TVA 19% sur vente - Client D|0.000|4631.254|||20261207||TND
+VE|Ventes|366|20261213|411000|Clients|||P00381|20261213|Facture VEN-1204 - Client E|37281.887|0.000|||20261213||TND
+VE|Ventes|366|20261213|701000|Ventes de produits finis|||P00381|20261213|Vente produit fini - Client E|0.000|31329.317|||20261213||TND
+VE|Ventes|366|20261213|445700|Etat - TVA collectée|||P00381|20261213|TVA 19% sur vente - Client E|0.000|5952.570|||20261213||TND
+VE|Ventes|367|20261212|411000|Clients|||P00382|20261212|Facture VEN-1205 - Client F|23461.560|0.000|||20261212||TND
+VE|Ventes|367|20261212|701000|Ventes de produits finis|||P00382|20261212|Vente produit fini - Client F|0.000|19715.597|||20261212||TND
+VE|Ventes|367|20261212|445700|Etat - TVA collectée|||P00382|20261212|TVA 19% sur vente - Client F|0.000|3745.963|||20261212||TND
+VE|Ventes|368|20261221|411000|Clients|||P00383|20261221|Facture VEN-1206 - Client G|34704.151|0.000|||20261221||TND
+VE|Ventes|368|20261221|701000|Ventes de produits finis|||P00383|20261221|Vente produit fini - Client G|0.000|29163.152|||20261221||TND
+VE|Ventes|368|20261221|445700|Etat - TVA collectée|||P00383|20261221|TVA 19% sur vente - Client G|0.000|5540.999|||20261221||TND
+VE|Ventes|369|20261210|411000|Clients|||P00384|20261210|Facture VEN-1207 - Client H|30826.350|0.000|||20261210||TND
+VE|Ventes|369|20261210|701000|Ventes de produits finis|||P00384|20261210|Vente produit fini - Client H|0.000|25904.496|||20261210||TND
+VE|Ventes|369|20261210|445700|Etat - TVA collectée|||P00384|20261210|TVA 19% sur vente - Client H|0.000|4921.854|||20261210||TND
+VE|Ventes|370|20261218|411000|Clients|||P00385|20261218|Facture VEN-1208 - Client A|41288.710|0.000|||20261218||TND
+VE|Ventes|370|20261218|701000|Ventes de produits finis|||P00385|20261218|Vente produit fini - Client A|0.000|34696.395|||20261218||TND
+VE|Ventes|370|20261218|445700|Etat - TVA collectée|||P00385|20261218|TVA 19% sur vente - Client A|0.000|6592.315|||20261218||TND
+VE|Ventes|371|20261204|411000|Clients|||P00386|20261204|Facture VEN-1209 - Client B|22439.988|0.000|||20261204||TND
+VE|Ventes|371|20261204|701000|Ventes de produits finis|||P00386|20261204|Vente produit fini - Client B|0.000|18857.133|||20261204||TND
+VE|Ventes|371|20261204|445700|Etat - TVA collectée|||P00386|20261204|TVA 19% sur vente - Client B|0.000|3582.855|||20261204||TND
+VE|Ventes|372|20261215|411000|Clients|||P00387|20261215|Facture VEN-1210 - Client C|29033.694|0.000|||20261215||TND
+VE|Ventes|372|20261215|701000|Ventes de produits finis|||P00387|20261215|Vente produit fini - Client C|0.000|24398.062|||20261215||TND
+VE|Ventes|372|20261215|445700|Etat - TVA collectée|||P00387|20261215|TVA 19% sur vente - Client C|0.000|4635.632|||20261215||TND
+AC|Achats|373|20261224|601000|Achats matières premières|||P00388|20261224|Achat MP - Fournisseur A|39781.764|0.000|||20261224||TND
+AC|Achats|373|20261224|445000|Etat - TVA déductible|||P00388|20261224|TVA déductible 19% - Fournisseur A|7558.535|0.000|||20261224||TND
+AC|Achats|373|20261224|401000|Fournisseurs|||P00388|20261224|Facture FRN-1200 - Fournisseur A|0.000|47340.299|||20261224||TND
+AC|Achats|374|20261224|601000|Achats matières premières|||P00389|20261224|Achat MP - Fournisseur B|40178.700|0.000|||20261224||TND
+AC|Achats|374|20261224|445000|Etat - TVA déductible|||P00389|20261224|TVA déductible 19% - Fournisseur B|7633.953|0.000|||20261224||TND
+AC|Achats|374|20261224|401000|Fournisseurs|||P00389|20261224|Facture FRN-1201 - Fournisseur B|0.000|47812.653|||20261224||TND
+AC|Achats|375|20261227|601000|Achats matières premières|||P00390|20261227|Achat MP - Fournisseur C|27415.433|0.000|||20261227||TND
+AC|Achats|375|20261227|445000|Etat - TVA déductible|||P00390|20261227|TVA déductible 19% - Fournisseur C|5208.932|0.000|||20261227||TND
+AC|Achats|375|20261227|401000|Fournisseurs|||P00390|20261227|Facture FRN-1202 - Fournisseur C|0.000|32624.365|||20261227||TND
+AC|Achats|376|20261211|601000|Achats matières premières|||P00391|20261211|Achat MP - Fournisseur D|32922.896|0.000|||20261211||TND
+AC|Achats|376|20261211|445000|Etat - TVA déductible|||P00391|20261211|TVA déductible 19% - Fournisseur D|6255.350|0.000|||20261211||TND
+AC|Achats|376|20261211|401000|Fournisseurs|||P00391|20261211|Facture FRN-1203 - Fournisseur D|0.000|39178.246|||20261211||TND
+AC|Achats|377|20261224|601000|Achats matières premières|||P00392|20261224|Achat MP - Fournisseur E|33507.963|0.000|||20261224||TND
+AC|Achats|377|20261224|445000|Etat - TVA déductible|||P00392|20261224|TVA déductible 19% - Fournisseur E|6366.513|0.000|||20261224||TND
+AC|Achats|377|20261224|401000|Fournisseurs|||P00392|20261224|Facture FRN-1204 - Fournisseur E|0.000|39874.476|||20261224||TND
+AC|Achats|378|20261223|601000|Achats matières premières|||P00393|20261223|Achat MP - Fournisseur F|42624.053|0.000|||20261223||TND
+AC|Achats|378|20261223|445000|Etat - TVA déductible|||P00393|20261223|TVA déductible 19% - Fournisseur F|8098.570|0.000|||20261223||TND
+AC|Achats|378|20261223|401000|Fournisseurs|||P00393|20261223|Facture FRN-1205 - Fournisseur F|0.000|50722.623|||20261223||TND
+AC|Achats|379|20261217|601000|Achats matières premières|||P00394|20261217|Achat MP - Fournisseur A|41867.206|0.000|||20261217||TND
+AC|Achats|379|20261217|445000|Etat - TVA déductible|||P00394|20261217|TVA déductible 19% - Fournisseur A|7954.769|0.000|||20261217||TND
+AC|Achats|379|20261217|401000|Fournisseurs|||P00394|20261217|Facture FRN-1206 - Fournisseur A|0.000|49821.975|||20261217||TND
+PA|Paie|380|20261227|641000|Salaires et appointements|||P00395|20261227|Salaires bruts 12/2026|84129.136|0.000|||20261227||TND
+PA|Paie|380|20261227|645000|Charges sociales (patronales CNSS)|||P00395|20261227|Charges patronales CNSS 12/2026|13881.307|0.000|||20261227||TND
+PA|Paie|380|20261227|421000|Personnel - Rémunérations dues|||P00395|20261227|Net à payer personnel|0.000|66041.372|||20261227||TND
+PA|Paie|380|20261227|431000|Sécurité sociale (CNSS)|||P00395|20261227|CNSS à payer|0.000|31969.072|||20261227||TND
+AC|Achats|381|20261221|606100|Fournitures non stockables (électricité)|||P00396|20261221|Electricité STEG|14283.961|0.000|||20261221||TND
+AC|Achats|381|20261221|401000|Fournisseurs|||P00396|20261221|Facture services - Electricité STEG|0.000|14283.961|||20261221||TND
+AC|Achats|382|20261227|606200|Fournitures (eau)|||P00397|20261227|Eau SONEDE|3091.706|0.000|||20261227||TND
+AC|Achats|382|20261227|401000|Fournisseurs|||P00397|20261227|Facture services - Eau SONEDE|0.000|3091.706|||20261227||TND
+AC|Achats|383|20261224|606300|Combustibles (gasoil)|||P00398|20261224|Gasoil flotte transport|20992.032|0.000|||20261224||TND
+AC|Achats|383|20261224|401000|Fournisseurs|||P00398|20261224|Facture services - Gasoil flotte transp|0.000|20992.032|||20261224||TND
+AC|Achats|384|20261218|613000|Locations|||P00399|20261218|Loyer locaux industriels|17029.937|0.000|||20261218||TND
+AC|Achats|384|20261218|401000|Fournisseurs|||P00399|20261218|Facture services - Loyer locaux industr|0.000|17029.937|||20261218||TND
+AC|Achats|385|20261216|616000|Primes d'assurance|||P00400|20261216|Assurances|6260.212|0.000|||20261216||TND
+AC|Achats|385|20261216|401000|Fournisseurs|||P00400|20261216|Facture services - Assurances|0.000|6260.212|||20261216||TND
+AC|Achats|386|20261227|624000|Transport sur ventes|||P00401|20261227|Transport sur ventes|13082.106|0.000|||20261227||TND
+AC|Achats|386|20261227|401000|Fournisseurs|||P00401|20261227|Facture services - Transport sur ventes|0.000|13082.106|||20261227||TND
+AC|Achats|387|20261215|626000|Frais postaux et télécom|||P00402|20261215|Télécom Tunisie Telecom|2627.263|0.000|||20261215||TND
+AC|Achats|387|20261215|401000|Fournisseurs|||P00402|20261215|Facture services - Télécom Tunisie Tele|0.000|2627.263|||20261215||TND
+AC|Achats|388|20261225|627000|Services bancaires|||P00403|20261225|Frais bancaires|1815.070|0.000|||20261225||TND
+AC|Achats|388|20261225|401000|Fournisseurs|||P00403|20261225|Facture services - Frais bancaires|0.000|1815.070|||20261225||TND
+AC|Achats|389|20261228|623000|Publicité et marketing|||P00404|20261228|Marketing et publicité|5120.628|0.000|||20261228||TND
+AC|Achats|389|20261228|401000|Fournisseurs|||P00404|20261228|Facture services - Marketing et publici|0.000|5120.628|||20261228||TND
+AC|Achats|390|20261226|615000|Entretien et réparations|||P00405|20261226|Entretien matériel|7339.379|0.000|||20261226||TND
+AC|Achats|390|20261226|401000|Fournisseurs|||P00405|20261226|Facture services - Entretien matériel|0.000|7339.379|||20261226||TND
+BQ|Banque|391|20261227|401000|Fournisseurs|||P00406|20261227|Règlements fournisseurs 12/2026|209704.287|0.000|||20261227||TND
+BQ|Banque|391|20261227|512100|Banque BIAT - compte courant|||P00406|20261227|Sortie banque BIAT 12|0.000|209704.287|||20261227||TND
+BQ|Banque|392|20261229|512100|Banque BIAT - compte courant|||P00407|20261229|Encaissements clients 12/2026|93882.676|0.000|||20261229||TND
+BQ|Banque|392|20261229|411000|Clients|||P00407|20261229|Règlements clients|0.000|93882.676|||20261229||TND
+BQ|Banque|393|20261205|661000|Charges d'intérêts|||P00408|20261205|Intérêts emprunt BIAT 12/2026|10208.333|0.000|||20261205||TND
+BQ|Banque|393|20261205|512100|Banque BIAT - compte courant|||P00408|20261205|Prélèvement BIAT|0.000|10208.333|||20261205||TND
+OD|Opérations diverses|394|20261230|681000|Dotations aux amortissements|||P00409|20261230|Dotation amortissements Q4 2026|92500.000|0.000|||20261230||TND
+OD|Opérations diverses|394|20261230|281500|Amortissements matériel industriel|||P00409|20261230|Amortissement matériel industriel Q4|0.000|60125.000|||20261230||TND
+OD|Opérations diverses|394|20261230|281300|Amortissements constructions|||P00409|20261230|Amortissement constructions Q4|0.000|32375.000|||20261230||TND

@@ -1,0 +1,125 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# Wakil .gitignore
+# Python backend (FastAPI + Anthropic SDK) + Vite/React frontend + macOS.
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── OS / editor noise ────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+
+# ── Secrets / env files ──────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+.installed.cfg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ── Node / Vite frontend ─────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.yarn-integrity
+.pnpm-store/
+
+# Vite build artefacts
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+.eslintcache
+.parcel-cache
+
+# ── Wakil runtime state (regenerable, not source) ────────────────────────────
+
+# SQLite audit + results store
+backend/app/data/audit.db
+backend/app/data/audit.db-shm
+backend/app/data/audit.db-wal
+backend/app/data/*.db
+backend/app/data/*.db-shm
+backend/app/data/*.db-wal
+
+# Chroma vector store (rebuilt on first launch by ingest scripts)
+backend/app/data/chroma_db/
+
+# Agent-generated .docx / .pdf / .xlsx outputs (drafts produced live)
+backend/app/data/outputs/
+
+# User uploads (runtime, never source)
+backend/app/data/uploads/
+
+# Demo company fixtures we ship deliberately — keep them tracked.
+# (Listed explicitly so a stricter blanket rule above wouldn't catch them.)
+!backend/app/data/companies/
+!backend/app/data/companies/**
+
+# ── Logs / temp ──────────────────────────────────────────────────────────────
+*.log
+logs/
+*.tmp
+*.bak
+*.orig
+tmp/
+temp/
+
+# ── Build / packaging artefacts ──────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tgz
+*.7z

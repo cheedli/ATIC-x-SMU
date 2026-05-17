@@ -1,0 +1,341 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Positivus-inspired palette — cream surface, near-black ink, lime accent.
+     Light = cream + black; Dark = black + cream + lime. */
+
+  --color-background: #F3F3F3;
+  --color-foreground: #191A23;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #191A23;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #191A23;
+
+  --color-muted: #F3F3F3;
+  --color-muted-foreground: #4A4B57;
+
+  --color-border: #191A23;
+  --color-input: rgba(25, 26, 35, 0.08);
+  --color-ring: rgba(185, 255, 102, 0.7);
+
+  --color-primary: #191A23;
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #191A23;
+  --color-secondary-foreground: #FFFFFF;
+
+  --color-accent: #B9FF66;
+  --color-accent-foreground: #191A23;
+
+  --color-gold: #B9FF66;
+  --color-gold-foreground: #191A23;
+
+  --color-clay: #B9FF66;
+  --color-olive: #B9FF66;
+  --color-sky: #B9FF66;
+
+  --color-destructive: #E94F4F;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-success: #B9FF66;
+  --color-success-foreground: #191A23;
+
+  --color-warning: #B9FF66;
+  --color-warning-foreground: #191A23;
+
+  --radius: 0.875rem;
+  --radius-sm: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+}
+
+html.dark {
+  --color-background: #191A23;
+  --color-foreground: #F3F3F3;
+
+  --color-card: #292A32;
+  --color-card-foreground: #F3F3F3;
+
+  --color-popover: #292A32;
+  --color-popover-foreground: #F3F3F3;
+
+  --color-muted: #292A32;
+  --color-muted-foreground: #B0B1BC;
+
+  --color-border: rgba(243, 243, 243, 0.14);
+  --color-input: rgba(243, 243, 243, 0.06);
+  --color-ring: rgba(185, 255, 102, 0.7);
+
+  --color-primary: #B9FF66;
+  --color-primary-foreground: #191A23;
+
+  --color-secondary: #292A32;
+  --color-secondary-foreground: #F3F3F3;
+
+  --color-accent: #B9FF66;
+  --color-accent-foreground: #191A23;
+
+  --color-gold: #B9FF66;
+  --color-gold-foreground: #191A23;
+
+  --color-destructive: #E94F4F;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-success: #B9FF66;
+  --color-success-foreground: #191A23;
+
+  --color-warning: #B9FF66;
+  --color-warning-foreground: #191A23;
+}
+
+@layer base {
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01" 1, "ss02" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  *::selection {
+    background-color: rgba(226, 194, 117, 0.35);
+    color: inherit;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(127, 127, 127, 0.15);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(127, 127, 127, 0.30);
+  }
+
+  :focus-visible { outline: none; }
+}
+
+@layer utilities {
+  /* Display gradient — Positivus lime washing into ink */
+  .text-gradient-wakil {
+    background: linear-gradient(135deg, var(--color-foreground) 0%, var(--color-foreground) 55%, var(--color-accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gradient-bone {
+    background: linear-gradient(180deg, var(--color-foreground) 0%, color-mix(in oklab, var(--color-foreground) 50%, transparent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Eyebrow caption */
+  .label-eyebrow {
+    font-size: 11px;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-weight: 700;
+    color: var(--color-foreground);
+  }
+
+  .mono-caption {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1.3;
+    letter-spacing: 0;
+    font-weight: 500;
+    color: var(--color-muted-foreground);
+  }
+
+  /* Positivus-style section label chip — lime highlight behind a word */
+  .chip-accent {
+    display: inline-flex;
+    align-items: center;
+    background: var(--color-accent);
+    color: var(--color-accent-foreground);
+    padding: 0.25rem 0.6rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  /* Surfaces become solid cards with the Positivus hard-shadow language */
+  .glass-panel {
+    background: var(--color-card);
+    border: 2px solid var(--color-foreground);
+    border-radius: 1.5rem;
+    box-shadow: 0 6px 0 0 var(--color-foreground);
+  }
+
+  /* Hairline rule — kept thin so existing dividers still read */
+  .hairline { border-color: color-mix(in oklab, var(--color-foreground) 18%, transparent); }
+
+  /* Dotted backdrop, neutral */
+  .grid-parchment {
+    background-image:
+      radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--color-foreground) 12%, transparent) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  /* Soft tonal vignette — neutral now, no gold/sky tint */
+  .vignette-gold {
+    background:
+      radial-gradient(circle at 50% 0%, color-mix(in oklab, var(--color-accent) 16%, transparent) 0%, transparent 55%),
+      radial-gradient(circle at 50% 100%, color-mix(in oklab, var(--color-foreground) 8%, transparent) 0%, transparent 70%);
+  }
+
+  /* Status pills — Positivus pill look: black border, bold, uppercase */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border: 2px solid var(--color-foreground);
+    background: var(--color-card);
+    color: var(--color-foreground);
+    line-height: 1;
+  }
+
+  .pill-success { background: var(--color-accent); color: var(--color-accent-foreground); }
+  .pill-warning { background: var(--color-card); color: var(--color-foreground); }
+  .pill-destructive { background: var(--color-destructive); color: var(--color-destructive-foreground); border-color: var(--color-destructive); }
+  .pill-info { background: var(--color-card); color: var(--color-foreground); }
+  .pill-gold { background: var(--color-accent); color: var(--color-accent-foreground); }
+
+  /* Soft elevation card — now a Positivus card with hard shadow */
+  .card-soft {
+    background: var(--color-card);
+    border: 2px solid var(--color-foreground);
+    border-radius: 2rem;
+    box-shadow: 0 6px 0 0 var(--color-foreground);
+  }
+
+  /* Shimmer text */
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  .shimmer {
+    background: linear-gradient(90deg,
+      var(--color-muted-foreground) 0%,
+      var(--color-foreground) 50%,
+      var(--color-muted-foreground) 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 2.4s linear infinite;
+  }
+
+  /* Tunisian motif: 8-point star (subtle) */
+  .star-eight {
+    background-image:
+      conic-gradient(from 0deg,
+        color-mix(in oklab, var(--color-accent) 10%, transparent) 0deg,
+        transparent 22.5deg 67.5deg,
+        color-mix(in oklab, var(--color-accent) 10%, transparent) 90deg,
+        transparent 112.5deg 157.5deg,
+        color-mix(in oklab, var(--color-accent) 10%, transparent) 180deg,
+        transparent 202.5deg 247.5deg,
+        color-mix(in oklab, var(--color-accent) 10%, transparent) 270deg,
+        transparent 292.5deg 337.5deg,
+        color-mix(in oklab, var(--color-accent) 10%, transparent) 360deg);
+  }
+
+  /* RTL support for Arabic */
+  [dir="rtl"] .flip-rtl { transform: scaleX(-1); }
+
+  /* Positivus-style range slider — thick track + bordered lime thumb */
+  .stress-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 12px;
+    border-radius: 999px;
+    background: rgba(243, 243, 243, 0.18);
+    border: 2px solid rgba(243, 243, 243, 0.4);
+    outline: none;
+    cursor: pointer;
+  }
+  .stress-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 22px;
+    width: 22px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    border: 2px solid var(--color-foreground);
+    cursor: grab;
+    box-shadow: 0 3px 0 0 var(--color-foreground);
+    transition: transform 120ms ease;
+  }
+  .stress-slider::-webkit-slider-thumb:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 0 var(--color-foreground);
+    cursor: grabbing;
+  }
+  .stress-slider::-moz-range-thumb {
+    height: 22px;
+    width: 22px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    border: 2px solid var(--color-foreground);
+    cursor: grab;
+    box-shadow: 0 3px 0 0 var(--color-foreground);
+  }
+}
+
+@layer utilities {
+  /* Document preview pane — render python-docx → HTML output */
+  .wakil-doc-preview p { margin: 0 0 0.55em 0; }
+  .wakil-doc-preview .wakil-heading {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 1.2em 0 0.5em 0;
+  }
+  .wakil-doc-preview .wakil-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+    margin-top: 1em;
+  }
+  .wakil-doc-preview .wakil-bullet,
+  .wakil-doc-preview .wakil-number {
+    margin-left: 1.5em;
+    list-style: disc;
+  }
+  .wakil-doc-preview .wakil-number {
+    list-style: decimal;
+  }
+}
